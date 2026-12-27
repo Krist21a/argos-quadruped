@@ -1,0 +1,1 @@
+Krist21a · ARGOS. One square per standard-split parent ID, in sorted order. Purple indicates adaptive-only success, orange indicates plan-once-only success, and grey indicates agreement. Source: evidence/decisions.csv.

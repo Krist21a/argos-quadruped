@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact if you use the accompanying analysis."
+title: "ARGOS — Is a better diagnosis worth the delay?"
+type: software
+authors:
+  - name: "Krist21a"
+    website: "https://github.com/Krist21a"
+version: "0.1.0"
+repository-code: "https://github.com/Krist21a/argos-quadruped"

@@ -1,0 +1,6 @@
+decisions {'split': 'test'} | active vs open_plan | +15 -16 =353 | delta -0.26 pp | 95% bootstrap [-3.12, +2.86] | 96 family blocks
+decisions {'split': 'test'} | active vs immediate | +18 -4 =362 | delta +3.65 pp | 95% bootstrap [+1.30, +6.25] | 96 family blocks
+decisions {'split': 'test'} | active vs probe | +88 -20 =276 | delta +17.71 pp | 95% bootstrap [+12.76, +22.92] | 96 family blocks
+decisions {'split': 'ood'} | active vs open_plan | +12 -16 =356 | delta -1.04 pp | 95% bootstrap [-3.39, +1.30] | 96 family blocks
+decisions {'split': 'ood'} | active vs immediate | +13 -8 =363 | delta +1.30 pp | 95% bootstrap [-0.78, +3.65] | 96 family blocks
+decisions {'split': 'ood'} | active vs probe | +56 -17 =311 | delta +10.16 pp | 95% bootstrap [+5.99, +14.32] | 96 family blocks

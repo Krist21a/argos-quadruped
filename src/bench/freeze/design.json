@@ -1,0 +1,102 @@
+{
+  "tag": "ARGOS-F1",
+  "created_utc": "2026-12-27T07:25:15.773558+00:00",
+  "splits": {
+    "train": 256,
+    "val": 64,
+    "test": 96,
+    "ood": 96
+  },
+  "causes": [
+    "normal",
+    "slip",
+    "weak",
+    "both"
+  ],
+  "pre_actions": [
+    "immediate",
+    "wait",
+    "probe"
+  ],
+  "actions": [
+    "normal",
+    "gentle",
+    "unload",
+    "hybrid"
+  ],
+  "obs": [
+    "roll",
+    "pitch",
+    "gyro_roll",
+    "gyro_pitch",
+    "acc_x",
+    "acc_z",
+    "v_est",
+    "x_est",
+    "q_FL_x",
+    "q_FL_z",
+    "q_FR_x",
+    "q_FR_z",
+    "q_RL_x",
+    "q_RL_z",
+    "q_RR_x",
+    "q_RR_z",
+    "dq_FL_x",
+    "dq_FL_z",
+    "dq_FR_x",
+    "dq_FR_z",
+    "dq_RL_x",
+    "dq_RL_z",
+    "dq_RR_x",
+    "dq_RR_z",
+    "fz_FL",
+    "fz_FR",
+    "fz_RL",
+    "fz_RR",
+    "speed",
+    "sin_phase",
+    "cos_phase",
+    "alarm_leg"
+  ],
+  "history": 32,
+  "future_steps": [
+    20,
+    40,
+    70,
+    100
+  ],
+  "dt": 0.01,
+  "probe_steps": 10,
+  "delays": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "prefix_steps": 80,
+  "end": 190,
+  "onset": 77,
+  "horizon": 110,
+  "numpy": "2.2.6",
+  "mujoco": "3.3.7",
+  "python": "3.12.3",
+  "plan_sha256": "30c2aefbe45f878bd58ee40aa18176f3870446bc0d2bc0a7432d44216b2aeebb",
+  "pilot_sha256": "78b18e7c97c001782ec8c958dd650e8152243dedfe9aaadf4c4c1a0317159e27",
+  "sha256": {
+    "bench/design.py": "18d66c5313ce16914ccabe7c6415b5143bee9bbb0c99ef63aa540b73147cac41",
+    "bench/generate.py": "b6c5775075a3ab08a854109ca5bd6c9ba21a7d49f0b4463ce1d5d39837efb29d",
+    "bench/preregister.md": "3b5df5d64b3f24d53cbc3254dceb4e0a2de113f9191acd86870ba37b21ff8433",
+    "bench/transfer.py": "09ec121584d0e27cce3c5f24db614b2222021d07c808a4cb5308900f10d677c6",
+    "bench/windows.py": "4315fe4a2e0c5bfc4bcd825ebe039d0b52b9c5723fe048675849e60a1062a22f",
+    "physics/core.py": "af6cf65c2fc3f6a005dd16aef92444fdc131e7420916b602f2feb49d31acbbfc",
+    "physics/rig.xml": "ff389cc2a0b971638f8519d946dc2a36d8d2efe0291abbe5b5797a1603a4136b"
+  }
+}

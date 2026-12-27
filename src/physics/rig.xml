@@ -1,0 +1,79 @@
+<mujoco model="ARGOS guided quadruped">
+  <compiler angle="radian"/>
+  <option timestep=".005" integrator="implicitfast" solver="Newton" cone="elliptic" iterations="12" tolerance="1e-9" gravity="0 0 -9.81"/>
+  <size nuserdata="6"/>
+  <default>
+    <geom condim="3" solref=".010 1" solimp=".92 .96 .002" rgba=".23 .25 .31 1"/>
+    <default class="shoe">
+      <geom type="sphere" size=".028" mass=".265" rgba=".18 .16 .21 1"/>
+      <joint type="slide" damping=".62" armature=".015" limited="true" solreflimit=".011 1"/>
+      <site type="sphere" size=".039" rgba=".47 .18 .91 .12"/>
+    </default>
+    <default class="shell">
+      <geom contype="0" conaffinity="0" mass="0" rgba=".78 .80 .87 1"/>
+    </default>
+  </default>
+  <worldbody>
+    <geom name="floor" type="plane" size="7 2 .1" rgba=".88 .88 .92 1"/>
+    <body name="torso">
+      <joint name="travel" type="slide" axis="1 0 0" damping="6"/>
+      <joint name="heave" type="slide" axis="0 0 1"/>
+      <joint name="roll" type="hinge" axis="1 0 0" damping=".78"/>
+      <joint name="pitch" type="hinge" axis="0 1 0" damping=".78"/>
+      <inertial pos="0 0 0" mass="8.5" diaginertia=".132 .273 .355"/>
+      <geom name="body_shell" type="box" size=".227 .121 .052" rgba=".89 .90 .94 1"/>
+      <geom class="shell" type="box" size=".185 .115 .018" pos="0 0 .054" rgba=".39 .11 .78 1"/>
+      <site name="imu" pos="0 0 0" size=".009"/>
+      <site name="hip_FL" pos=".201 .141 0" size=".015"/>
+      <site name="hip_FR" pos=".201 -.141 0" size=".015"/>
+      <site name="hip_RL" pos="-.201 .141 0" size=".015"/>
+      <site name="hip_RR" pos="-.201 -.141 0" size=".015"/>
+      <body name="leg_FL" pos=".201 .141 -.272" childclass="shoe">
+        <joint name="x_FL" axis="1 0 0" range="-.163 .163"/>
+        <joint name="z_FL" axis="0 0 1" range="-.065 .123"/>
+        <geom name="foot_FL"/><site name="sole_FL"/>
+      </body>
+      <body name="leg_FR" pos=".201 -.141 -.272" childclass="shoe">
+        <joint name="x_FR" axis="1 0 0" range="-.163 .163"/>
+        <joint name="z_FR" axis="0 0 1" range="-.065 .123"/>
+        <geom name="foot_FR"/><site name="sole_FR"/>
+      </body>
+      <body name="leg_RL" pos="-.201 .141 -.272" childclass="shoe">
+        <joint name="x_RL" axis="1 0 0" range="-.163 .163"/>
+        <joint name="z_RL" axis="0 0 1" range="-.065 .123"/>
+        <geom name="foot_RL"/><site name="sole_RL"/>
+      </body>
+      <body name="leg_RR" pos="-.201 -.141 -.272" childclass="shoe">
+        <joint name="x_RR" axis="1 0 0" range="-.163 .163"/>
+        <joint name="z_RR" axis="0 0 1" range="-.065 .123"/>
+        <geom name="foot_RR"/><site name="sole_RR"/>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <pair name="pair_FL" geom1="floor" geom2="foot_FL" friction=".9 .9 .005 .0001 .0001" condim="3" solref=".010 1"/>
+    <pair name="pair_FR" geom1="floor" geom2="foot_FR" friction=".9 .9 .005 .0001 .0001" condim="3" solref=".010 1"/>
+    <pair name="pair_RL" geom1="floor" geom2="foot_RL" friction=".9 .9 .005 .0001 .0001" condim="3" solref=".010 1"/>
+    <pair name="pair_RR" geom1="floor" geom2="foot_RR" friction=".9 .9 .005 .0001 .0001" condim="3" solref=".010 1"/>
+  </contact>
+  <tendon>
+    <spatial name="strut_FL" width=".018" rgba=".31 .31 .40 1"><site site="hip_FL"/><site site="sole_FL"/></spatial>
+    <spatial name="strut_FR" width=".018" rgba=".31 .31 .40 1"><site site="hip_FR"/><site site="sole_FR"/></spatial>
+    <spatial name="strut_RL" width=".018" rgba=".31 .31 .40 1"><site site="hip_RL"/><site site="sole_RL"/></spatial>
+    <spatial name="strut_RR" width=".018" rgba=".31 .31 .40 1"><site site="hip_RR"/><site site="sole_RR"/></spatial>
+  </tendon>
+  <actuator>
+    <motor name="fx_FL" joint="x_FL"/><motor name="fz_FL" joint="z_FL"/>
+    <motor name="fx_FR" joint="x_FR"/><motor name="fz_FR" joint="z_FR"/>
+    <motor name="fx_RL" joint="x_RL"/><motor name="fz_RL" joint="z_RL"/>
+    <motor name="fx_RR" joint="x_RR"/><motor name="fz_RR" joint="z_RR"/>
+  </actuator>
+  <sensor>
+    <gyro name="omega" site="imu"/>
+    <accelerometer name="specific_force" site="imu"/>
+    <touch name="normal_FL" site="sole_FL"/>
+    <touch name="normal_FR" site="sole_FR"/>
+    <touch name="normal_RL" site="sole_RL"/>
+    <touch name="normal_RR" site="sole_RR"/>
+  </sensor>
+</mujoco>

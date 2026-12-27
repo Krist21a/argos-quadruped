@@ -1,0 +1,9218 @@
+[
+  {
+    "split": "train",
+    "family": "T000",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000000,
+      "leg": 0,
+      "mu": 0.085779,
+      "strength": 0.569019,
+      "speed": 0.762467,
+      "offset": -0.004849,
+      "length": 0.33888,
+      "phase": 2,
+      "push": 10.532191,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T001",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000001,
+      "leg": 1,
+      "mu": 0.112124,
+      "strength": 0.592112,
+      "speed": 0.770471,
+      "offset": 0.016848,
+      "length": 0.312538,
+      "phase": 0,
+      "push": 10.038763,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T002",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000002,
+      "leg": 0,
+      "mu": 0.074293,
+      "strength": 0.554891,
+      "speed": 0.807624,
+      "offset": 0.020636,
+      "length": 0.281227,
+      "phase": -2,
+      "push": 17.878671,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T003",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000003,
+      "leg": 1,
+      "mu": 0.122784,
+      "strength": 0.522981,
+      "speed": 0.81222,
+      "offset": 0.016449,
+      "length": 0.30259,
+      "phase": -2,
+      "push": -19.723013,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T004",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000004,
+      "leg": 0,
+      "mu": 0.045706,
+      "strength": 0.551316,
+      "speed": 0.717586,
+      "offset": 0.010134,
+      "length": 0.333633,
+      "phase": -4,
+      "push": -1.783638,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T005",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000005,
+      "leg": 1,
+      "mu": 0.079666,
+      "strength": 0.573926,
+      "speed": 0.786984,
+      "offset": -0.001159,
+      "length": 0.277019,
+      "phase": -1,
+      "push": -5.974941,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T006",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000006,
+      "leg": 0,
+      "mu": 0.083225,
+      "strength": 0.5668,
+      "speed": 0.64808,
+      "offset": 0.008553,
+      "length": 0.235574,
+      "phase": 1,
+      "push": -4.133238,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T007",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000007,
+      "leg": 1,
+      "mu": 0.129495,
+      "strength": 0.581253,
+      "speed": 0.721203,
+      "offset": -0.006052,
+      "length": 0.359002,
+      "phase": -2,
+      "push": -9.790648,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T008",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000008,
+      "leg": 0,
+      "mu": 0.052433,
+      "strength": 0.425111,
+      "speed": 0.815901,
+      "offset": 0.001377,
+      "length": 0.329755,
+      "phase": 3,
+      "push": 19.612014,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T009",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000009,
+      "leg": 1,
+      "mu": 0.091405,
+      "strength": 0.554631,
+      "speed": 0.773979,
+      "offset": -0.028599,
+      "length": 0.331112,
+      "phase": 0,
+      "push": 19.333991,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T010",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000010,
+      "leg": 0,
+      "mu": 0.037579,
+      "strength": 0.451951,
+      "speed": 0.693718,
+      "offset": 0.004147,
+      "length": 0.292087,
+      "phase": 4,
+      "push": -13.611945,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T011",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000011,
+      "leg": 1,
+      "mu": 0.129287,
+      "strength": 0.39826,
+      "speed": 0.813445,
+      "offset": -0.005419,
+      "length": 0.287432,
+      "phase": 0,
+      "push": -7.765579,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T012",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000012,
+      "leg": 0,
+      "mu": 0.040411,
+      "strength": 0.618441,
+      "speed": 0.744081,
+      "offset": 0.026345,
+      "length": 0.296583,
+      "phase": -4,
+      "push": 15.475393,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T013",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000013,
+      "leg": 1,
+      "mu": 0.053155,
+      "strength": 0.473592,
+      "speed": 0.709782,
+      "offset": 0.02761,
+      "length": 0.298551,
+      "phase": 4,
+      "push": 7.624302,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T014",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000014,
+      "leg": 0,
+      "mu": 0.101891,
+      "strength": 0.453373,
+      "speed": 0.706376,
+      "offset": -0.01639,
+      "length": 0.255052,
+      "phase": 4,
+      "push": -6.321903,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T015",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000015,
+      "leg": 1,
+      "mu": 0.07929,
+      "strength": 0.610878,
+      "speed": 0.745024,
+      "offset": -0.017275,
+      "length": 0.309375,
+      "phase": -3,
+      "push": -17.704382,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T016",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000016,
+      "leg": 0,
+      "mu": 0.138681,
+      "strength": 0.489452,
+      "speed": 0.723094,
+      "offset": 0.039847,
+      "length": 0.383689,
+      "phase": 1,
+      "push": -18.780209,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T017",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000017,
+      "leg": 1,
+      "mu": 0.066971,
+      "strength": 0.394615,
+      "speed": 0.753612,
+      "offset": -0.037766,
+      "length": 0.265481,
+      "phase": 2,
+      "push": 18.619337,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T018",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000018,
+      "leg": 0,
+      "mu": 0.090914,
+      "strength": 0.449064,
+      "speed": 0.799573,
+      "offset": -0.016998,
+      "length": 0.296551,
+      "phase": 0,
+      "push": -18.596543,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T019",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000019,
+      "leg": 1,
+      "mu": 0.03637,
+      "strength": 0.424796,
+      "speed": 0.672629,
+      "offset": -0.034067,
+      "length": 0.260803,
+      "phase": -4,
+      "push": -1.599469,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T020",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000020,
+      "leg": 0,
+      "mu": 0.116661,
+      "strength": 0.567674,
+      "speed": 0.808301,
+      "offset": -0.037547,
+      "length": 0.268693,
+      "phase": -2,
+      "push": -12.249014,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T021",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000021,
+      "leg": 1,
+      "mu": 0.119741,
+      "strength": 0.509031,
+      "speed": 0.64728,
+      "offset": -0.018693,
+      "length": 0.379047,
+      "phase": 3,
+      "push": 10.27016,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T022",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000022,
+      "leg": 0,
+      "mu": 0.117362,
+      "strength": 0.557695,
+      "speed": 0.639023,
+      "offset": -0.000841,
+      "length": 0.346448,
+      "phase": 4,
+      "push": 18.626503,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T023",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000023,
+      "leg": 1,
+      "mu": 0.114812,
+      "strength": 0.648895,
+      "speed": 0.663808,
+      "offset": 0.038846,
+      "length": 0.26116,
+      "phase": 0,
+      "push": 14.62169,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T024",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000024,
+      "leg": 0,
+      "mu": 0.037722,
+      "strength": 0.529064,
+      "speed": 0.706064,
+      "offset": -0.016472,
+      "length": 0.339274,
+      "phase": -3,
+      "push": -16.163189,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T025",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000025,
+      "leg": 1,
+      "mu": 0.136793,
+      "strength": 0.498143,
+      "speed": 0.818148,
+      "offset": 0.038759,
+      "length": 0.387763,
+      "phase": 4,
+      "push": 18.278516,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T026",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000026,
+      "leg": 0,
+      "mu": 0.085388,
+      "strength": 0.619645,
+      "speed": 0.773987,
+      "offset": 0.002909,
+      "length": 0.35446,
+      "phase": -1,
+      "push": 1.384879,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T027",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000027,
+      "leg": 1,
+      "mu": 0.139571,
+      "strength": 0.398283,
+      "speed": 0.646199,
+      "offset": 0.035356,
+      "length": 0.337464,
+      "phase": 1,
+      "push": 4.030428,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T028",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000028,
+      "leg": 0,
+      "mu": 0.049134,
+      "strength": 0.521985,
+      "speed": 0.72517,
+      "offset": 0.009496,
+      "length": 0.2656,
+      "phase": -2,
+      "push": -17.236595,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T029",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000029,
+      "leg": 1,
+      "mu": 0.089445,
+      "strength": 0.646934,
+      "speed": 0.804829,
+      "offset": 0.024612,
+      "length": 0.284801,
+      "phase": -2,
+      "push": -6.480761,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T030",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000030,
+      "leg": 0,
+      "mu": 0.112336,
+      "strength": 0.437362,
+      "speed": 0.699331,
+      "offset": -0.024412,
+      "length": 0.396427,
+      "phase": -2,
+      "push": 19.564135,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T031",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000031,
+      "leg": 1,
+      "mu": 0.113537,
+      "strength": 0.391388,
+      "speed": 0.697403,
+      "offset": 0.039226,
+      "length": 0.359638,
+      "phase": 2,
+      "push": -18.720087,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T032",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000032,
+      "leg": 0,
+      "mu": 0.039795,
+      "strength": 0.456902,
+      "speed": 0.796226,
+      "offset": 0.036234,
+      "length": 0.357801,
+      "phase": -1,
+      "push": -7.772889,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T033",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000033,
+      "leg": 1,
+      "mu": 0.095227,
+      "strength": 0.567995,
+      "speed": 0.777839,
+      "offset": 0.018502,
+      "length": 0.288943,
+      "phase": 2,
+      "push": 19.511686,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T034",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000034,
+      "leg": 0,
+      "mu": 0.050537,
+      "strength": 0.449352,
+      "speed": 0.628189,
+      "offset": -0.031697,
+      "length": 0.345243,
+      "phase": 4,
+      "push": -19.935319,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T035",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000035,
+      "leg": 1,
+      "mu": 0.107429,
+      "strength": 0.447768,
+      "speed": 0.630409,
+      "offset": 0.020486,
+      "length": 0.375609,
+      "phase": -4,
+      "push": -1.130804,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T036",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000036,
+      "leg": 0,
+      "mu": 0.121264,
+      "strength": 0.498367,
+      "speed": 0.716355,
+      "offset": 0.033194,
+      "length": 0.370676,
+      "phase": 2,
+      "push": 15.138754,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T037",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000037,
+      "leg": 1,
+      "mu": 0.103423,
+      "strength": 0.441292,
+      "speed": 0.698277,
+      "offset": -0.0032,
+      "length": 0.355794,
+      "phase": -3,
+      "push": 17.29102,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T038",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000038,
+      "leg": 0,
+      "mu": 0.037982,
+      "strength": 0.400953,
+      "speed": 0.799448,
+      "offset": 0.024894,
+      "length": 0.242341,
+      "phase": -2,
+      "push": -3.346822,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T039",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000039,
+      "leg": 1,
+      "mu": 0.102787,
+      "strength": 0.628316,
+      "speed": 0.689719,
+      "offset": -0.008713,
+      "length": 0.346745,
+      "phase": -4,
+      "push": -5.103433,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T040",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000040,
+      "leg": 0,
+      "mu": 0.071749,
+      "strength": 0.606879,
+      "speed": 0.726795,
+      "offset": -0.02717,
+      "length": 0.281785,
+      "phase": -4,
+      "push": -8.447739,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T041",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000041,
+      "leg": 1,
+      "mu": 0.093483,
+      "strength": 0.527397,
+      "speed": 0.635948,
+      "offset": -0.030838,
+      "length": 0.260537,
+      "phase": 3,
+      "push": 1.785042,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T042",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000042,
+      "leg": 0,
+      "mu": 0.07238,
+      "strength": 0.633036,
+      "speed": 0.636419,
+      "offset": -0.019965,
+      "length": 0.339548,
+      "phase": -3,
+      "push": 0.355195,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T043",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000043,
+      "leg": 1,
+      "mu": 0.123691,
+      "strength": 0.623074,
+      "speed": 0.767294,
+      "offset": 0.020096,
+      "length": 0.267406,
+      "phase": 0,
+      "push": 15.705379,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T044",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000044,
+      "leg": 0,
+      "mu": 0.11391,
+      "strength": 0.488798,
+      "speed": 0.725589,
+      "offset": -0.013828,
+      "length": 0.324569,
+      "phase": 0,
+      "push": -0.065937,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T045",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000045,
+      "leg": 1,
+      "mu": 0.127218,
+      "strength": 0.477474,
+      "speed": 0.630802,
+      "offset": -0.019222,
+      "length": 0.279269,
+      "phase": -2,
+      "push": 8.702807,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T046",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000046,
+      "leg": 0,
+      "mu": 0.108292,
+      "strength": 0.547609,
+      "speed": 0.631747,
+      "offset": 0.004492,
+      "length": 0.232155,
+      "phase": -4,
+      "push": -10.177473,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T047",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000047,
+      "leg": 1,
+      "mu": 0.081104,
+      "strength": 0.471971,
+      "speed": 0.679858,
+      "offset": 0.037103,
+      "length": 0.269977,
+      "phase": 0,
+      "push": -5.461845,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T048",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000048,
+      "leg": 0,
+      "mu": 0.090791,
+      "strength": 0.441394,
+      "speed": 0.7499,
+      "offset": -0.022132,
+      "length": 0.299326,
+      "phase": -4,
+      "push": 19.738181,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T049",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000049,
+      "leg": 1,
+      "mu": 0.032743,
+      "strength": 0.545151,
+      "speed": 0.793479,
+      "offset": 0.02696,
+      "length": 0.265109,
+      "phase": 3,
+      "push": 1.381759,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T050",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000050,
+      "leg": 0,
+      "mu": 0.114005,
+      "strength": 0.446186,
+      "speed": 0.819215,
+      "offset": 0.006884,
+      "length": 0.359207,
+      "phase": 0,
+      "push": -13.062899,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T051",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000051,
+      "leg": 1,
+      "mu": 0.053556,
+      "strength": 0.424466,
+      "speed": 0.701765,
+      "offset": 0.023369,
+      "length": 0.32827,
+      "phase": 3,
+      "push": 18.265635,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T052",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000052,
+      "leg": 0,
+      "mu": 0.07886,
+      "strength": 0.552703,
+      "speed": 0.710184,
+      "offset": -0.011613,
+      "length": 0.315162,
+      "phase": 4,
+      "push": 2.353421,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T053",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000053,
+      "leg": 1,
+      "mu": 0.062224,
+      "strength": 0.517863,
+      "speed": 0.805044,
+      "offset": 0.014879,
+      "length": 0.231538,
+      "phase": 1,
+      "push": -16.096531,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T054",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000054,
+      "leg": 0,
+      "mu": 0.132245,
+      "strength": 0.650353,
+      "speed": 0.622122,
+      "offset": 0.024237,
+      "length": 0.268274,
+      "phase": -3,
+      "push": 1.604999,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T055",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000055,
+      "leg": 1,
+      "mu": 0.081838,
+      "strength": 0.532646,
+      "speed": 0.64491,
+      "offset": 0.005831,
+      "length": 0.306454,
+      "phase": 2,
+      "push": 0.860173,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T056",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000056,
+      "leg": 0,
+      "mu": 0.063264,
+      "strength": 0.568222,
+      "speed": 0.699193,
+      "offset": -0.004258,
+      "length": 0.282494,
+      "phase": 2,
+      "push": 4.295805,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T057",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000057,
+      "leg": 1,
+      "mu": 0.079636,
+      "strength": 0.498963,
+      "speed": 0.705311,
+      "offset": 0.025009,
+      "length": 0.320595,
+      "phase": 1,
+      "push": 12.858806,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T058",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000058,
+      "leg": 0,
+      "mu": 0.039331,
+      "strength": 0.41579,
+      "speed": 0.75301,
+      "offset": 0.028142,
+      "length": 0.327073,
+      "phase": 4,
+      "push": -19.675121,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T059",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000059,
+      "leg": 1,
+      "mu": 0.138071,
+      "strength": 0.419563,
+      "speed": 0.779924,
+      "offset": -0.036133,
+      "length": 0.373785,
+      "phase": -2,
+      "push": 8.465696,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T060",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000060,
+      "leg": 0,
+      "mu": 0.040153,
+      "strength": 0.491409,
+      "speed": 0.772113,
+      "offset": -0.016902,
+      "length": 0.362226,
+      "phase": -3,
+      "push": -13.8317,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T061",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000061,
+      "leg": 1,
+      "mu": 0.064716,
+      "strength": 0.489401,
+      "speed": 0.704142,
+      "offset": -0.019866,
+      "length": 0.373953,
+      "phase": 1,
+      "push": 12.717789,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T062",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000062,
+      "leg": 0,
+      "mu": 0.103016,
+      "strength": 0.447014,
+      "speed": 0.689888,
+      "offset": -0.028634,
+      "length": 0.248178,
+      "phase": 4,
+      "push": 2.214999,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T063",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000063,
+      "leg": 1,
+      "mu": 0.114418,
+      "strength": 0.506398,
+      "speed": 0.657166,
+      "offset": 0.002107,
+      "length": 0.308078,
+      "phase": 0,
+      "push": 2.493274,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T064",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000064,
+      "leg": 0,
+      "mu": 0.115917,
+      "strength": 0.400222,
+      "speed": 0.68467,
+      "offset": 0.031081,
+      "length": 0.234575,
+      "phase": 1,
+      "push": 3.814478,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T065",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000065,
+      "leg": 1,
+      "mu": 0.11447,
+      "strength": 0.445149,
+      "speed": 0.74735,
+      "offset": 0.018871,
+      "length": 0.388157,
+      "phase": -2,
+      "push": 13.021156,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T066",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000066,
+      "leg": 0,
+      "mu": 0.137593,
+      "strength": 0.53493,
+      "speed": 0.70128,
+      "offset": 0.025882,
+      "length": 0.365591,
+      "phase": 3,
+      "push": -19.913199,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T067",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000067,
+      "leg": 1,
+      "mu": 0.13513,
+      "strength": 0.494439,
+      "speed": 0.63534,
+      "offset": -0.035592,
+      "length": 0.279771,
+      "phase": -1,
+      "push": -1.644532,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T068",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000068,
+      "leg": 0,
+      "mu": 0.058242,
+      "strength": 0.498809,
+      "speed": 0.724851,
+      "offset": -0.013508,
+      "length": 0.380044,
+      "phase": 2,
+      "push": 15.209167,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T069",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000069,
+      "leg": 1,
+      "mu": 0.07542,
+      "strength": 0.543068,
+      "speed": 0.657087,
+      "offset": 0.00053,
+      "length": 0.261521,
+      "phase": -3,
+      "push": -12.645576,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T070",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000070,
+      "leg": 0,
+      "mu": 0.090989,
+      "strength": 0.5968,
+      "speed": 0.678503,
+      "offset": 0.013473,
+      "length": 0.390066,
+      "phase": -4,
+      "push": 17.81259,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T071",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000071,
+      "leg": 1,
+      "mu": 0.075868,
+      "strength": 0.454475,
+      "speed": 0.787296,
+      "offset": -0.006595,
+      "length": 0.272367,
+      "phase": 1,
+      "push": 7.973123,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T072",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000072,
+      "leg": 0,
+      "mu": 0.125978,
+      "strength": 0.41807,
+      "speed": 0.802646,
+      "offset": 0.035218,
+      "length": 0.248348,
+      "phase": -2,
+      "push": 17.507023,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T073",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000073,
+      "leg": 1,
+      "mu": 0.042176,
+      "strength": 0.656019,
+      "speed": 0.750669,
+      "offset": 0.022361,
+      "length": 0.352081,
+      "phase": 1,
+      "push": -9.935297,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T074",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000074,
+      "leg": 0,
+      "mu": 0.12551,
+      "strength": 0.472513,
+      "speed": 0.665122,
+      "offset": -0.025484,
+      "length": 0.293369,
+      "phase": 3,
+      "push": -17.116663,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T075",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000075,
+      "leg": 1,
+      "mu": 0.054695,
+      "strength": 0.411759,
+      "speed": 0.677114,
+      "offset": 0.006887,
+      "length": 0.304345,
+      "phase": 0,
+      "push": 15.192422,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T076",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000076,
+      "leg": 0,
+      "mu": 0.139935,
+      "strength": 0.433268,
+      "speed": 0.715294,
+      "offset": 0.005184,
+      "length": 0.365949,
+      "phase": 4,
+      "push": -12.884151,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T077",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000077,
+      "leg": 1,
+      "mu": 0.079737,
+      "strength": 0.49441,
+      "speed": 0.628353,
+      "offset": 0.009266,
+      "length": 0.269033,
+      "phase": 0,
+      "push": 0.407447,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T078",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000078,
+      "leg": 0,
+      "mu": 0.122217,
+      "strength": 0.529262,
+      "speed": 0.761336,
+      "offset": 0.001179,
+      "length": 0.232769,
+      "phase": -4,
+      "push": -5.218215,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T079",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000079,
+      "leg": 1,
+      "mu": 0.061014,
+      "strength": 0.61789,
+      "speed": 0.649493,
+      "offset": -0.011514,
+      "length": 0.334919,
+      "phase": 4,
+      "push": 3.689872,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T080",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000080,
+      "leg": 0,
+      "mu": 0.064074,
+      "strength": 0.461188,
+      "speed": 0.651383,
+      "offset": 0.015976,
+      "length": 0.357144,
+      "phase": 1,
+      "push": -3.982986,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T081",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000081,
+      "leg": 1,
+      "mu": 0.079855,
+      "strength": 0.631155,
+      "speed": 0.767485,
+      "offset": 0.000325,
+      "length": 0.350773,
+      "phase": 0,
+      "push": -5.936649,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T082",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000082,
+      "leg": 0,
+      "mu": 0.046447,
+      "strength": 0.612118,
+      "speed": 0.755953,
+      "offset": 0.001576,
+      "length": 0.230314,
+      "phase": -4,
+      "push": 9.600642,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T083",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000083,
+      "leg": 1,
+      "mu": 0.115518,
+      "strength": 0.531998,
+      "speed": 0.766,
+      "offset": 0.003848,
+      "length": 0.240653,
+      "phase": 2,
+      "push": 4.202924,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T084",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000084,
+      "leg": 0,
+      "mu": 0.073516,
+      "strength": 0.522974,
+      "speed": 0.688357,
+      "offset": 0.01016,
+      "length": 0.306908,
+      "phase": -3,
+      "push": 9.877914,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T085",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000085,
+      "leg": 1,
+      "mu": 0.090876,
+      "strength": 0.46309,
+      "speed": 0.805481,
+      "offset": 0.034076,
+      "length": 0.337107,
+      "phase": -1,
+      "push": 19.555179,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T086",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000086,
+      "leg": 0,
+      "mu": 0.089521,
+      "strength": 0.646058,
+      "speed": 0.633181,
+      "offset": 0.033201,
+      "length": 0.387933,
+      "phase": -3,
+      "push": 16.592973,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T087",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000087,
+      "leg": 1,
+      "mu": 0.045899,
+      "strength": 0.50179,
+      "speed": 0.783727,
+      "offset": 0.038166,
+      "length": 0.320921,
+      "phase": 0,
+      "push": 11.234672,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T088",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000088,
+      "leg": 0,
+      "mu": 0.089101,
+      "strength": 0.489732,
+      "speed": 0.68999,
+      "offset": -0.028875,
+      "length": 0.243556,
+      "phase": 3,
+      "push": -17.652584,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T089",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000089,
+      "leg": 1,
+      "mu": 0.120308,
+      "strength": 0.494055,
+      "speed": 0.815412,
+      "offset": -0.03806,
+      "length": 0.309768,
+      "phase": 1,
+      "push": -16.997597,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T090",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000090,
+      "leg": 0,
+      "mu": 0.042118,
+      "strength": 0.445831,
+      "speed": 0.71208,
+      "offset": -0.004629,
+      "length": 0.375431,
+      "phase": -1,
+      "push": 19.383215,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T091",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000091,
+      "leg": 1,
+      "mu": 0.056768,
+      "strength": 0.630718,
+      "speed": 0.6828,
+      "offset": 0.011648,
+      "length": 0.262197,
+      "phase": -3,
+      "push": 17.189513,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T092",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000092,
+      "leg": 0,
+      "mu": 0.133572,
+      "strength": 0.523092,
+      "speed": 0.711359,
+      "offset": -0.034576,
+      "length": 0.392166,
+      "phase": 0,
+      "push": -2.112491,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T093",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000093,
+      "leg": 1,
+      "mu": 0.058602,
+      "strength": 0.658352,
+      "speed": 0.814345,
+      "offset": 0.020209,
+      "length": 0.269081,
+      "phase": -3,
+      "push": 14.391619,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T094",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000094,
+      "leg": 0,
+      "mu": 0.089097,
+      "strength": 0.537609,
+      "speed": 0.7062,
+      "offset": 0.025267,
+      "length": 0.351031,
+      "phase": 1,
+      "push": 11.030929,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T095",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000095,
+      "leg": 1,
+      "mu": 0.125982,
+      "strength": 0.40188,
+      "speed": 0.785265,
+      "offset": -0.006643,
+      "length": 0.249729,
+      "phase": -3,
+      "push": 4.636839,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T096",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000096,
+      "leg": 0,
+      "mu": 0.120897,
+      "strength": 0.579337,
+      "speed": 0.815053,
+      "offset": 0.009841,
+      "length": 0.310936,
+      "phase": -1,
+      "push": 7.53823,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T097",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000097,
+      "leg": 1,
+      "mu": 0.129571,
+      "strength": 0.532357,
+      "speed": 0.635642,
+      "offset": -0.014082,
+      "length": 0.340926,
+      "phase": 4,
+      "push": -8.33806,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T098",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000098,
+      "leg": 0,
+      "mu": 0.129354,
+      "strength": 0.588793,
+      "speed": 0.750279,
+      "offset": 0.012725,
+      "length": 0.301186,
+      "phase": -4,
+      "push": 7.772051,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T099",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000099,
+      "leg": 1,
+      "mu": 0.050113,
+      "strength": 0.592348,
+      "speed": 0.654451,
+      "offset": -0.002766,
+      "length": 0.271232,
+      "phase": 3,
+      "push": -12.647303,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T100",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000100,
+      "leg": 0,
+      "mu": 0.049973,
+      "strength": 0.468704,
+      "speed": 0.62128,
+      "offset": 0.022338,
+      "length": 0.29296,
+      "phase": -2,
+      "push": -9.448695,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T101",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000101,
+      "leg": 1,
+      "mu": 0.131258,
+      "strength": 0.423785,
+      "speed": 0.633689,
+      "offset": -0.036078,
+      "length": 0.290068,
+      "phase": 3,
+      "push": 9.61725,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T102",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000102,
+      "leg": 0,
+      "mu": 0.091708,
+      "strength": 0.611423,
+      "speed": 0.773721,
+      "offset": 0.036149,
+      "length": 0.257792,
+      "phase": 1,
+      "push": -6.1019,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T103",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000103,
+      "leg": 1,
+      "mu": 0.079127,
+      "strength": 0.542208,
+      "speed": 0.729798,
+      "offset": 0.00108,
+      "length": 0.286965,
+      "phase": -3,
+      "push": 12.164678,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T104",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000104,
+      "leg": 0,
+      "mu": 0.118068,
+      "strength": 0.438397,
+      "speed": 0.689445,
+      "offset": -0.03302,
+      "length": 0.292352,
+      "phase": -2,
+      "push": 8.403877,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T105",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000105,
+      "leg": 1,
+      "mu": 0.084195,
+      "strength": 0.575803,
+      "speed": 0.656734,
+      "offset": -0.001882,
+      "length": 0.343652,
+      "phase": 1,
+      "push": -8.576672,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T106",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000106,
+      "leg": 0,
+      "mu": 0.055829,
+      "strength": 0.473083,
+      "speed": 0.66516,
+      "offset": 0.005483,
+      "length": 0.355122,
+      "phase": -1,
+      "push": -14.802615,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T107",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000107,
+      "leg": 1,
+      "mu": 0.078067,
+      "strength": 0.486976,
+      "speed": 0.803484,
+      "offset": -0.024247,
+      "length": 0.289048,
+      "phase": -3,
+      "push": -16.427784,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T108",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000108,
+      "leg": 0,
+      "mu": 0.103193,
+      "strength": 0.405032,
+      "speed": 0.749718,
+      "offset": 0.013545,
+      "length": 0.258248,
+      "phase": -4,
+      "push": -16.936161,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T109",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000109,
+      "leg": 1,
+      "mu": 0.040239,
+      "strength": 0.473853,
+      "speed": 0.638878,
+      "offset": -0.039575,
+      "length": 0.338985,
+      "phase": -3,
+      "push": 16.275269,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T110",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000110,
+      "leg": 0,
+      "mu": 0.099411,
+      "strength": 0.604971,
+      "speed": 0.796056,
+      "offset": -0.019877,
+      "length": 0.36762,
+      "phase": 3,
+      "push": -3.383286,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T111",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000111,
+      "leg": 1,
+      "mu": 0.093154,
+      "strength": 0.596424,
+      "speed": 0.682301,
+      "offset": -0.026482,
+      "length": 0.246429,
+      "phase": 3,
+      "push": -18.045211,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T112",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000112,
+      "leg": 0,
+      "mu": 0.0694,
+      "strength": 0.539908,
+      "speed": 0.766021,
+      "offset": 0.027288,
+      "length": 0.384691,
+      "phase": 3,
+      "push": -11.181163,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T113",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000113,
+      "leg": 1,
+      "mu": 0.099495,
+      "strength": 0.497242,
+      "speed": 0.621727,
+      "offset": 0.009996,
+      "length": 0.394348,
+      "phase": 3,
+      "push": 13.705047,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T114",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000114,
+      "leg": 0,
+      "mu": 0.032778,
+      "strength": 0.557712,
+      "speed": 0.7767,
+      "offset": 0.01474,
+      "length": 0.310535,
+      "phase": -1,
+      "push": 2.96431,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T115",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000115,
+      "leg": 1,
+      "mu": 0.061189,
+      "strength": 0.571691,
+      "speed": 0.653357,
+      "offset": -0.006545,
+      "length": 0.391971,
+      "phase": -4,
+      "push": 18.81681,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T116",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000116,
+      "leg": 0,
+      "mu": 0.127619,
+      "strength": 0.428483,
+      "speed": 0.796556,
+      "offset": 0.025329,
+      "length": 0.255783,
+      "phase": 1,
+      "push": 14.873386,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T117",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000117,
+      "leg": 1,
+      "mu": 0.050156,
+      "strength": 0.545184,
+      "speed": 0.742225,
+      "offset": 0.036515,
+      "length": 0.368747,
+      "phase": 1,
+      "push": -6.297459,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T118",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000118,
+      "leg": 0,
+      "mu": 0.100144,
+      "strength": 0.448569,
+      "speed": 0.672228,
+      "offset": 0.010944,
+      "length": 0.24249,
+      "phase": -4,
+      "push": -14.633305,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T119",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000119,
+      "leg": 1,
+      "mu": 0.086181,
+      "strength": 0.476706,
+      "speed": 0.796221,
+      "offset": -0.006535,
+      "length": 0.380358,
+      "phase": -2,
+      "push": 0.007975,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T120",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000120,
+      "leg": 0,
+      "mu": 0.039255,
+      "strength": 0.602622,
+      "speed": 0.806521,
+      "offset": 0.00032,
+      "length": 0.299088,
+      "phase": -3,
+      "push": -13.207825,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T121",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000121,
+      "leg": 1,
+      "mu": 0.102964,
+      "strength": 0.544143,
+      "speed": 0.655007,
+      "offset": -0.022815,
+      "length": 0.379917,
+      "phase": 2,
+      "push": 16.446157,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T122",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000122,
+      "leg": 0,
+      "mu": 0.111616,
+      "strength": 0.600756,
+      "speed": 0.817526,
+      "offset": -0.011934,
+      "length": 0.30428,
+      "phase": 0,
+      "push": -5.49005,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T123",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000123,
+      "leg": 1,
+      "mu": 0.102994,
+      "strength": 0.531301,
+      "speed": 0.698814,
+      "offset": 0.029497,
+      "length": 0.29699,
+      "phase": 4,
+      "push": -3.419593,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T124",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000124,
+      "leg": 0,
+      "mu": 0.127789,
+      "strength": 0.408419,
+      "speed": 0.656685,
+      "offset": 0.016778,
+      "length": 0.367107,
+      "phase": 4,
+      "push": 9.542522,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T125",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000125,
+      "leg": 1,
+      "mu": 0.049626,
+      "strength": 0.400017,
+      "speed": 0.702125,
+      "offset": -0.030589,
+      "length": 0.319673,
+      "phase": 2,
+      "push": 19.710795,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T126",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000126,
+      "leg": 0,
+      "mu": 0.125236,
+      "strength": 0.627696,
+      "speed": 0.623247,
+      "offset": -0.018896,
+      "length": 0.341998,
+      "phase": 2,
+      "push": 3.896349,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T127",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000127,
+      "leg": 1,
+      "mu": 0.066679,
+      "strength": 0.500314,
+      "speed": 0.64952,
+      "offset": 0.004524,
+      "length": 0.236078,
+      "phase": -4,
+      "push": -11.253903,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T128",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000128,
+      "leg": 0,
+      "mu": 0.047349,
+      "strength": 0.427382,
+      "speed": 0.808055,
+      "offset": -0.01516,
+      "length": 0.337683,
+      "phase": -1,
+      "push": 16.461493,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T129",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000129,
+      "leg": 1,
+      "mu": 0.106933,
+      "strength": 0.392524,
+      "speed": 0.620484,
+      "offset": -0.035471,
+      "length": 0.284451,
+      "phase": -1,
+      "push": -4.82063,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T130",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000130,
+      "leg": 0,
+      "mu": 0.067742,
+      "strength": 0.570774,
+      "speed": 0.804766,
+      "offset": -0.010774,
+      "length": 0.353982,
+      "phase": 0,
+      "push": 5.962843,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T131",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000131,
+      "leg": 1,
+      "mu": 0.071495,
+      "strength": 0.4191,
+      "speed": 0.663299,
+      "offset": -0.03042,
+      "length": 0.275594,
+      "phase": -4,
+      "push": 10.074423,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T132",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000132,
+      "leg": 0,
+      "mu": 0.051191,
+      "strength": 0.43519,
+      "speed": 0.720236,
+      "offset": 0.006395,
+      "length": 0.314547,
+      "phase": 4,
+      "push": -1.056069,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T133",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000133,
+      "leg": 1,
+      "mu": 0.036245,
+      "strength": 0.475639,
+      "speed": 0.726527,
+      "offset": 0.017172,
+      "length": 0.278903,
+      "phase": 1,
+      "push": -14.706513,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T134",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000134,
+      "leg": 0,
+      "mu": 0.057849,
+      "strength": 0.511271,
+      "speed": 0.627895,
+      "offset": 0.030117,
+      "length": 0.301928,
+      "phase": 0,
+      "push": 11.037173,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T135",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000135,
+      "leg": 1,
+      "mu": 0.043795,
+      "strength": 0.568039,
+      "speed": 0.769447,
+      "offset": 0.026005,
+      "length": 0.307735,
+      "phase": 4,
+      "push": 16.301557,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T136",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000136,
+      "leg": 0,
+      "mu": 0.035432,
+      "strength": 0.411818,
+      "speed": 0.621,
+      "offset": -0.00738,
+      "length": 0.239231,
+      "phase": 1,
+      "push": -19.405766,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T137",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000137,
+      "leg": 1,
+      "mu": 0.135861,
+      "strength": 0.480693,
+      "speed": 0.691792,
+      "offset": 0.030025,
+      "length": 0.373007,
+      "phase": -3,
+      "push": 2.588347,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T138",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000138,
+      "leg": 0,
+      "mu": 0.137903,
+      "strength": 0.467204,
+      "speed": 0.6585,
+      "offset": 0.029879,
+      "length": 0.345866,
+      "phase": -4,
+      "push": -11.419516,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T139",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000139,
+      "leg": 1,
+      "mu": 0.116179,
+      "strength": 0.464263,
+      "speed": 0.775798,
+      "offset": -0.039034,
+      "length": 0.317368,
+      "phase": 4,
+      "push": -11.908928,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T140",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000140,
+      "leg": 0,
+      "mu": 0.092997,
+      "strength": 0.597835,
+      "speed": 0.638146,
+      "offset": -0.017724,
+      "length": 0.344144,
+      "phase": 0,
+      "push": 0.085319,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T141",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000141,
+      "leg": 1,
+      "mu": 0.082231,
+      "strength": 0.550997,
+      "speed": 0.701941,
+      "offset": 0.001587,
+      "length": 0.28873,
+      "phase": 3,
+      "push": 10.737158,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T142",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000142,
+      "leg": 0,
+      "mu": 0.108482,
+      "strength": 0.469607,
+      "speed": 0.626703,
+      "offset": -0.014176,
+      "length": 0.282732,
+      "phase": -1,
+      "push": -8.297535,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T143",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000143,
+      "leg": 1,
+      "mu": 0.034318,
+      "strength": 0.585864,
+      "speed": 0.631392,
+      "offset": -0.012384,
+      "length": 0.320193,
+      "phase": -3,
+      "push": -5.050321,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T144",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000144,
+      "leg": 0,
+      "mu": 0.043489,
+      "strength": 0.39471,
+      "speed": 0.669653,
+      "offset": -0.023441,
+      "length": 0.363456,
+      "phase": -4,
+      "push": 7.889961,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T145",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000145,
+      "leg": 1,
+      "mu": 0.083323,
+      "strength": 0.527689,
+      "speed": 0.636055,
+      "offset": 0.004699,
+      "length": 0.231311,
+      "phase": 2,
+      "push": 14.095685,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T146",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000146,
+      "leg": 0,
+      "mu": 0.121115,
+      "strength": 0.658046,
+      "speed": 0.812699,
+      "offset": 0.02286,
+      "length": 0.320991,
+      "phase": -2,
+      "push": -14.615626,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T147",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000147,
+      "leg": 1,
+      "mu": 0.074324,
+      "strength": 0.481674,
+      "speed": 0.78714,
+      "offset": -0.010673,
+      "length": 0.357071,
+      "phase": -4,
+      "push": 15.908059,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T148",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000148,
+      "leg": 0,
+      "mu": 0.071149,
+      "strength": 0.484541,
+      "speed": 0.753531,
+      "offset": 0.002571,
+      "length": 0.398257,
+      "phase": 2,
+      "push": -8.275875,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T149",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000149,
+      "leg": 1,
+      "mu": 0.105428,
+      "strength": 0.564217,
+      "speed": 0.623514,
+      "offset": 0.012418,
+      "length": 0.286753,
+      "phase": 0,
+      "push": -7.50611,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T150",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000150,
+      "leg": 0,
+      "mu": 0.03528,
+      "strength": 0.591225,
+      "speed": 0.654814,
+      "offset": 0.018477,
+      "length": 0.371277,
+      "phase": 1,
+      "push": 14.649736,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T151",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000151,
+      "leg": 1,
+      "mu": 0.059976,
+      "strength": 0.563369,
+      "speed": 0.808959,
+      "offset": -0.004265,
+      "length": 0.257703,
+      "phase": -4,
+      "push": 1.629037,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T152",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000152,
+      "leg": 0,
+      "mu": 0.13175,
+      "strength": 0.545514,
+      "speed": 0.667888,
+      "offset": -0.020345,
+      "length": 0.379886,
+      "phase": -3,
+      "push": -6.956335,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T153",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000153,
+      "leg": 1,
+      "mu": 0.031884,
+      "strength": 0.410062,
+      "speed": 0.653124,
+      "offset": -0.0004,
+      "length": 0.33674,
+      "phase": 4,
+      "push": -19.880002,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T154",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000154,
+      "leg": 0,
+      "mu": 0.050938,
+      "strength": 0.655865,
+      "speed": 0.803572,
+      "offset": -0.035527,
+      "length": 0.380337,
+      "phase": -2,
+      "push": -7.480661,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T155",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000155,
+      "leg": 1,
+      "mu": 0.060291,
+      "strength": 0.571675,
+      "speed": 0.746461,
+      "offset": -0.007289,
+      "length": 0.311061,
+      "phase": -1,
+      "push": -6.004884,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T156",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000156,
+      "leg": 0,
+      "mu": 0.134672,
+      "strength": 0.403181,
+      "speed": 0.70067,
+      "offset": -0.018174,
+      "length": 0.324828,
+      "phase": 3,
+      "push": -15.879673,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T157",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000157,
+      "leg": 1,
+      "mu": 0.095008,
+      "strength": 0.621761,
+      "speed": 0.664388,
+      "offset": 0.027016,
+      "length": 0.346078,
+      "phase": 2,
+      "push": -18.036357,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T158",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000158,
+      "leg": 0,
+      "mu": 0.056999,
+      "strength": 0.539406,
+      "speed": 0.628535,
+      "offset": 0.023912,
+      "length": 0.383994,
+      "phase": 4,
+      "push": -15.083754,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T159",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000159,
+      "leg": 1,
+      "mu": 0.05675,
+      "strength": 0.576086,
+      "speed": 0.746761,
+      "offset": -0.021146,
+      "length": 0.328646,
+      "phase": -1,
+      "push": 6.204272,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T160",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000160,
+      "leg": 0,
+      "mu": 0.111474,
+      "strength": 0.530031,
+      "speed": 0.700976,
+      "offset": 0.010292,
+      "length": 0.246805,
+      "phase": -2,
+      "push": -13.602546,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T161",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000161,
+      "leg": 1,
+      "mu": 0.130286,
+      "strength": 0.482283,
+      "speed": 0.632406,
+      "offset": -0.020176,
+      "length": 0.290095,
+      "phase": -4,
+      "push": -8.206159,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T162",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000162,
+      "leg": 0,
+      "mu": 0.037747,
+      "strength": 0.509765,
+      "speed": 0.668232,
+      "offset": 0.011342,
+      "length": 0.288318,
+      "phase": 2,
+      "push": 19.015934,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T163",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000163,
+      "leg": 1,
+      "mu": 0.049929,
+      "strength": 0.528476,
+      "speed": 0.705824,
+      "offset": 0.015674,
+      "length": 0.348709,
+      "phase": 3,
+      "push": 18.624601,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T164",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000164,
+      "leg": 0,
+      "mu": 0.12822,
+      "strength": 0.48073,
+      "speed": 0.625922,
+      "offset": 0.035716,
+      "length": 0.313507,
+      "phase": 0,
+      "push": -15.938941,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T165",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000165,
+      "leg": 1,
+      "mu": 0.136436,
+      "strength": 0.630829,
+      "speed": 0.817073,
+      "offset": -0.037248,
+      "length": 0.283148,
+      "phase": -1,
+      "push": 8.185403,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T166",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000166,
+      "leg": 0,
+      "mu": 0.128012,
+      "strength": 0.608327,
+      "speed": 0.73403,
+      "offset": -0.002694,
+      "length": 0.37422,
+      "phase": -4,
+      "push": -2.606624,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T167",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000167,
+      "leg": 1,
+      "mu": 0.084863,
+      "strength": 0.415066,
+      "speed": 0.626587,
+      "offset": 0.021954,
+      "length": 0.329746,
+      "phase": -4,
+      "push": 5.360477,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T168",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000168,
+      "leg": 0,
+      "mu": 0.113617,
+      "strength": 0.625198,
+      "speed": 0.73543,
+      "offset": 0.007534,
+      "length": 0.385169,
+      "phase": 1,
+      "push": 19.311339,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T169",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000169,
+      "leg": 1,
+      "mu": 0.101765,
+      "strength": 0.422899,
+      "speed": 0.625487,
+      "offset": 0.007263,
+      "length": 0.281539,
+      "phase": -3,
+      "push": 1.417888,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T170",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000170,
+      "leg": 0,
+      "mu": 0.106915,
+      "strength": 0.606853,
+      "speed": 0.711178,
+      "offset": 0.028231,
+      "length": 0.315515,
+      "phase": 1,
+      "push": -12.718655,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T171",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000171,
+      "leg": 1,
+      "mu": 0.056872,
+      "strength": 0.509931,
+      "speed": 0.689639,
+      "offset": -0.005168,
+      "length": 0.327649,
+      "phase": -2,
+      "push": 10.237518,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T172",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000172,
+      "leg": 0,
+      "mu": 0.115035,
+      "strength": 0.447572,
+      "speed": 0.73652,
+      "offset": 0.0182,
+      "length": 0.276679,
+      "phase": -1,
+      "push": 16.1722,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T173",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000173,
+      "leg": 1,
+      "mu": 0.125713,
+      "strength": 0.467604,
+      "speed": 0.790623,
+      "offset": -0.011396,
+      "length": 0.280969,
+      "phase": 2,
+      "push": 16.402716,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T174",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000174,
+      "leg": 0,
+      "mu": 0.088227,
+      "strength": 0.412031,
+      "speed": 0.655966,
+      "offset": -0.001541,
+      "length": 0.270297,
+      "phase": 0,
+      "push": -3.046252,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T175",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000175,
+      "leg": 1,
+      "mu": 0.122665,
+      "strength": 0.613119,
+      "speed": 0.673413,
+      "offset": -0.022771,
+      "length": 0.305586,
+      "phase": 2,
+      "push": -17.766072,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T176",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000176,
+      "leg": 0,
+      "mu": 0.042159,
+      "strength": 0.471689,
+      "speed": 0.785386,
+      "offset": -0.0028,
+      "length": 0.338691,
+      "phase": 3,
+      "push": 7.569925,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T177",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000177,
+      "leg": 1,
+      "mu": 0.112406,
+      "strength": 0.469965,
+      "speed": 0.759334,
+      "offset": 0.027597,
+      "length": 0.264486,
+      "phase": 3,
+      "push": 0.505412,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T178",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000178,
+      "leg": 0,
+      "mu": 0.135964,
+      "strength": 0.632873,
+      "speed": 0.813563,
+      "offset": 0.028948,
+      "length": 0.301246,
+      "phase": -4,
+      "push": -0.033477,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T179",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000179,
+      "leg": 1,
+      "mu": 0.038002,
+      "strength": 0.436788,
+      "speed": 0.81482,
+      "offset": -0.035947,
+      "length": 0.392405,
+      "phase": -2,
+      "push": -6.008137,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T180",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000180,
+      "leg": 0,
+      "mu": 0.109372,
+      "strength": 0.502615,
+      "speed": 0.693073,
+      "offset": 0.030332,
+      "length": 0.332904,
+      "phase": -1,
+      "push": -17.619647,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T181",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000181,
+      "leg": 1,
+      "mu": 0.085672,
+      "strength": 0.638819,
+      "speed": 0.8103,
+      "offset": 0.025806,
+      "length": 0.24734,
+      "phase": 4,
+      "push": -12.060271,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T182",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000182,
+      "leg": 0,
+      "mu": 0.138484,
+      "strength": 0.47969,
+      "speed": 0.67191,
+      "offset": 0.027874,
+      "length": 0.37559,
+      "phase": 4,
+      "push": 7.227253,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T183",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000183,
+      "leg": 1,
+      "mu": 0.077207,
+      "strength": 0.611359,
+      "speed": 0.733716,
+      "offset": -0.005204,
+      "length": 0.370369,
+      "phase": -2,
+      "push": 1.426311,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T184",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000184,
+      "leg": 0,
+      "mu": 0.054532,
+      "strength": 0.586676,
+      "speed": 0.809038,
+      "offset": 0.001462,
+      "length": 0.238678,
+      "phase": -2,
+      "push": 10.962209,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T185",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000185,
+      "leg": 1,
+      "mu": 0.102389,
+      "strength": 0.654548,
+      "speed": 0.672979,
+      "offset": 0.037979,
+      "length": 0.275067,
+      "phase": -4,
+      "push": -0.323789,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T186",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000186,
+      "leg": 0,
+      "mu": 0.123471,
+      "strength": 0.570792,
+      "speed": 0.629946,
+      "offset": -0.000903,
+      "length": 0.304696,
+      "phase": 1,
+      "push": -4.650724,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T187",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000187,
+      "leg": 1,
+      "mu": 0.063322,
+      "strength": 0.539984,
+      "speed": 0.708866,
+      "offset": 0.012029,
+      "length": 0.373838,
+      "phase": -2,
+      "push": 14.617202,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T188",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000188,
+      "leg": 0,
+      "mu": 0.057986,
+      "strength": 0.479532,
+      "speed": 0.754309,
+      "offset": 0.000294,
+      "length": 0.35936,
+      "phase": 1,
+      "push": 4.767421,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T189",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000189,
+      "leg": 1,
+      "mu": 0.110338,
+      "strength": 0.403192,
+      "speed": 0.692025,
+      "offset": 0.033749,
+      "length": 0.281687,
+      "phase": 0,
+      "push": 17.950669,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T190",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000190,
+      "leg": 0,
+      "mu": 0.129598,
+      "strength": 0.433128,
+      "speed": 0.787771,
+      "offset": -0.016807,
+      "length": 0.315943,
+      "phase": 1,
+      "push": -6.243404,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T191",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000191,
+      "leg": 1,
+      "mu": 0.110756,
+      "strength": 0.512437,
+      "speed": 0.733864,
+      "offset": -0.017314,
+      "length": 0.285015,
+      "phase": 2,
+      "push": -9.369098,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T192",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000192,
+      "leg": 0,
+      "mu": 0.096626,
+      "strength": 0.492434,
+      "speed": 0.645205,
+      "offset": -0.019346,
+      "length": 0.345275,
+      "phase": -3,
+      "push": 16.221903,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T193",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000193,
+      "leg": 1,
+      "mu": 0.112065,
+      "strength": 0.589615,
+      "speed": 0.670635,
+      "offset": -0.028692,
+      "length": 0.264545,
+      "phase": 0,
+      "push": 11.89501,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T194",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000194,
+      "leg": 0,
+      "mu": 0.079032,
+      "strength": 0.468902,
+      "speed": 0.628066,
+      "offset": -0.005761,
+      "length": 0.254612,
+      "phase": -2,
+      "push": 15.787956,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T195",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000195,
+      "leg": 1,
+      "mu": 0.032316,
+      "strength": 0.58155,
+      "speed": 0.65024,
+      "offset": 0.001262,
+      "length": 0.35107,
+      "phase": -3,
+      "push": 19.246652,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T196",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000196,
+      "leg": 0,
+      "mu": 0.085498,
+      "strength": 0.513978,
+      "speed": 0.751998,
+      "offset": -0.01543,
+      "length": 0.260937,
+      "phase": -1,
+      "push": -7.973509,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T197",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000197,
+      "leg": 1,
+      "mu": 0.088765,
+      "strength": 0.499167,
+      "speed": 0.64437,
+      "offset": -0.036569,
+      "length": 0.286416,
+      "phase": -1,
+      "push": -16.770238,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T198",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000198,
+      "leg": 0,
+      "mu": 0.105125,
+      "strength": 0.396574,
+      "speed": 0.80382,
+      "offset": -0.025375,
+      "length": 0.381317,
+      "phase": -3,
+      "push": 1.84218,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T199",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000199,
+      "leg": 1,
+      "mu": 0.048021,
+      "strength": 0.408514,
+      "speed": 0.662794,
+      "offset": -0.007803,
+      "length": 0.323459,
+      "phase": -4,
+      "push": -14.259358,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T200",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000200,
+      "leg": 0,
+      "mu": 0.088894,
+      "strength": 0.440635,
+      "speed": 0.674284,
+      "offset": -0.016285,
+      "length": 0.322927,
+      "phase": 3,
+      "push": 10.747534,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T201",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000201,
+      "leg": 1,
+      "mu": 0.087087,
+      "strength": 0.526849,
+      "speed": 0.625096,
+      "offset": -0.031694,
+      "length": 0.298941,
+      "phase": 4,
+      "push": -1.847805,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T202",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000202,
+      "leg": 0,
+      "mu": 0.130438,
+      "strength": 0.438763,
+      "speed": 0.781369,
+      "offset": -0.031147,
+      "length": 0.276638,
+      "phase": 0,
+      "push": 13.673945,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T203",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000203,
+      "leg": 1,
+      "mu": 0.084117,
+      "strength": 0.64184,
+      "speed": 0.673789,
+      "offset": 0.00972,
+      "length": 0.278385,
+      "phase": 3,
+      "push": -11.456026,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T204",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000204,
+      "leg": 0,
+      "mu": 0.070023,
+      "strength": 0.544715,
+      "speed": 0.682674,
+      "offset": -0.034029,
+      "length": 0.359703,
+      "phase": 1,
+      "push": 4.765142,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T205",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000205,
+      "leg": 1,
+      "mu": 0.113703,
+      "strength": 0.51556,
+      "speed": 0.732811,
+      "offset": 0.008158,
+      "length": 0.296667,
+      "phase": -1,
+      "push": -17.657838,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T206",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000206,
+      "leg": 0,
+      "mu": 0.034576,
+      "strength": 0.398708,
+      "speed": 0.749052,
+      "offset": -0.028371,
+      "length": 0.308249,
+      "phase": -2,
+      "push": 8.207407,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T207",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000207,
+      "leg": 1,
+      "mu": 0.053447,
+      "strength": 0.478557,
+      "speed": 0.677695,
+      "offset": 0.037588,
+      "length": 0.234151,
+      "phase": 1,
+      "push": -16.321153,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T208",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000208,
+      "leg": 0,
+      "mu": 0.105941,
+      "strength": 0.500602,
+      "speed": 0.738751,
+      "offset": -0.009792,
+      "length": 0.232053,
+      "phase": 0,
+      "push": 17.1611,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T209",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000209,
+      "leg": 1,
+      "mu": 0.04777,
+      "strength": 0.631872,
+      "speed": 0.782828,
+      "offset": -0.032147,
+      "length": 0.301388,
+      "phase": 3,
+      "push": 9.724474,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T210",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000210,
+      "leg": 0,
+      "mu": 0.040304,
+      "strength": 0.554221,
+      "speed": 0.724116,
+      "offset": 0.037638,
+      "length": 0.330198,
+      "phase": -4,
+      "push": -2.84104,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T211",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000211,
+      "leg": 1,
+      "mu": 0.040272,
+      "strength": 0.52472,
+      "speed": 0.793117,
+      "offset": -0.006256,
+      "length": 0.260679,
+      "phase": 3,
+      "push": -14.499211,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T212",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000212,
+      "leg": 0,
+      "mu": 0.127556,
+      "strength": 0.467627,
+      "speed": 0.702704,
+      "offset": 0.007801,
+      "length": 0.292029,
+      "phase": -4,
+      "push": -2.130528,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T213",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000213,
+      "leg": 1,
+      "mu": 0.07169,
+      "strength": 0.481178,
+      "speed": 0.742329,
+      "offset": -0.016344,
+      "length": 0.29058,
+      "phase": -1,
+      "push": -12.88618,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T214",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000214,
+      "leg": 0,
+      "mu": 0.060898,
+      "strength": 0.650484,
+      "speed": 0.6735,
+      "offset": -0.002586,
+      "length": 0.311983,
+      "phase": -1,
+      "push": 16.816307,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T215",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000215,
+      "leg": 1,
+      "mu": 0.068694,
+      "strength": 0.49748,
+      "speed": 0.726189,
+      "offset": -0.01467,
+      "length": 0.38295,
+      "phase": 2,
+      "push": -7.210503,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T216",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000216,
+      "leg": 0,
+      "mu": 0.054463,
+      "strength": 0.604421,
+      "speed": 0.620053,
+      "offset": -0.01953,
+      "length": 0.319215,
+      "phase": -3,
+      "push": 15.90959,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T217",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000217,
+      "leg": 1,
+      "mu": 0.038446,
+      "strength": 0.545703,
+      "speed": 0.682201,
+      "offset": -0.013217,
+      "length": 0.233911,
+      "phase": 4,
+      "push": -18.97882,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T218",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000218,
+      "leg": 0,
+      "mu": 0.126139,
+      "strength": 0.441794,
+      "speed": 0.647887,
+      "offset": -0.029111,
+      "length": 0.328116,
+      "phase": -3,
+      "push": -9.031012,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T219",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000219,
+      "leg": 1,
+      "mu": 0.131847,
+      "strength": 0.513577,
+      "speed": 0.738152,
+      "offset": -0.022355,
+      "length": 0.343224,
+      "phase": -3,
+      "push": 5.11712,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T220",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000220,
+      "leg": 0,
+      "mu": 0.068941,
+      "strength": 0.647247,
+      "speed": 0.638383,
+      "offset": 0.031358,
+      "length": 0.313282,
+      "phase": -3,
+      "push": 3.260598,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T221",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000221,
+      "leg": 1,
+      "mu": 0.118146,
+      "strength": 0.552897,
+      "speed": 0.790193,
+      "offset": 0.001989,
+      "length": 0.279526,
+      "phase": 0,
+      "push": 13.965878,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T222",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000222,
+      "leg": 0,
+      "mu": 0.068367,
+      "strength": 0.512443,
+      "speed": 0.713501,
+      "offset": -0.034077,
+      "length": 0.384734,
+      "phase": -4,
+      "push": -0.551374,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T223",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000223,
+      "leg": 1,
+      "mu": 0.110828,
+      "strength": 0.532032,
+      "speed": 0.806744,
+      "offset": -0.032344,
+      "length": 0.279887,
+      "phase": 2,
+      "push": -12.327213,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T224",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000224,
+      "leg": 0,
+      "mu": 0.116118,
+      "strength": 0.58457,
+      "speed": 0.658115,
+      "offset": 0.019585,
+      "length": 0.27458,
+      "phase": 4,
+      "push": -17.437159,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T225",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000225,
+      "leg": 1,
+      "mu": 0.101203,
+      "strength": 0.520253,
+      "speed": 0.731207,
+      "offset": -0.000915,
+      "length": 0.277076,
+      "phase": 0,
+      "push": -12.399858,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T226",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000226,
+      "leg": 0,
+      "mu": 0.099887,
+      "strength": 0.505751,
+      "speed": 0.627004,
+      "offset": -0.012338,
+      "length": 0.399178,
+      "phase": 0,
+      "push": 3.373199,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T227",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000227,
+      "leg": 1,
+      "mu": 0.035861,
+      "strength": 0.657651,
+      "speed": 0.772597,
+      "offset": 0.016379,
+      "length": 0.306619,
+      "phase": -4,
+      "push": 6.728366,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T228",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000228,
+      "leg": 0,
+      "mu": 0.038852,
+      "strength": 0.49939,
+      "speed": 0.753931,
+      "offset": 0.032522,
+      "length": 0.30578,
+      "phase": 3,
+      "push": 3.832678,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T229",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000229,
+      "leg": 1,
+      "mu": 0.066655,
+      "strength": 0.439098,
+      "speed": 0.814682,
+      "offset": -0.005147,
+      "length": 0.384028,
+      "phase": 2,
+      "push": 17.006488,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T230",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000230,
+      "leg": 0,
+      "mu": 0.122607,
+      "strength": 0.561376,
+      "speed": 0.813249,
+      "offset": 0.000617,
+      "length": 0.342255,
+      "phase": -3,
+      "push": 16.518725,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T231",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000231,
+      "leg": 1,
+      "mu": 0.134555,
+      "strength": 0.586587,
+      "speed": 0.764552,
+      "offset": -0.007701,
+      "length": 0.258261,
+      "phase": 3,
+      "push": -5.916335,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T232",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000232,
+      "leg": 0,
+      "mu": 0.079259,
+      "strength": 0.448709,
+      "speed": 0.738535,
+      "offset": 0.012711,
+      "length": 0.269541,
+      "phase": 0,
+      "push": -6.525223,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T233",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000233,
+      "leg": 1,
+      "mu": 0.070838,
+      "strength": 0.542156,
+      "speed": 0.688272,
+      "offset": 0.019357,
+      "length": 0.345327,
+      "phase": -3,
+      "push": -7.928512,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T234",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000234,
+      "leg": 0,
+      "mu": 0.120469,
+      "strength": 0.463476,
+      "speed": 0.627202,
+      "offset": -0.004523,
+      "length": 0.237584,
+      "phase": -2,
+      "push": 10.192381,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T235",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000235,
+      "leg": 1,
+      "mu": 0.09427,
+      "strength": 0.633647,
+      "speed": 0.756173,
+      "offset": 0.011623,
+      "length": 0.3258,
+      "phase": 2,
+      "push": 17.914434,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T236",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000236,
+      "leg": 0,
+      "mu": 0.091705,
+      "strength": 0.39493,
+      "speed": 0.78911,
+      "offset": 0.000442,
+      "length": 0.322003,
+      "phase": 4,
+      "push": -7.362789,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T237",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000237,
+      "leg": 1,
+      "mu": 0.117582,
+      "strength": 0.635927,
+      "speed": 0.748585,
+      "offset": 0.027876,
+      "length": 0.321274,
+      "phase": -4,
+      "push": -12.441676,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T238",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000238,
+      "leg": 0,
+      "mu": 0.047623,
+      "strength": 0.483726,
+      "speed": 0.627765,
+      "offset": 0.020304,
+      "length": 0.34254,
+      "phase": -3,
+      "push": 1.619968,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T239",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000239,
+      "leg": 1,
+      "mu": 0.049294,
+      "strength": 0.4828,
+      "speed": 0.802623,
+      "offset": 0.035264,
+      "length": 0.285578,
+      "phase": 4,
+      "push": -3.352007,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T240",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000240,
+      "leg": 0,
+      "mu": 0.130399,
+      "strength": 0.58434,
+      "speed": 0.698143,
+      "offset": -0.039915,
+      "length": 0.277943,
+      "phase": 4,
+      "push": 5.402982,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T241",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000241,
+      "leg": 1,
+      "mu": 0.055888,
+      "strength": 0.464375,
+      "speed": 0.756593,
+      "offset": 0.035235,
+      "length": 0.369625,
+      "phase": -3,
+      "push": -15.845623,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T242",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000242,
+      "leg": 0,
+      "mu": 0.130695,
+      "strength": 0.466636,
+      "speed": 0.766981,
+      "offset": 0.005068,
+      "length": 0.303802,
+      "phase": 2,
+      "push": 2.714454,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T243",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000243,
+      "leg": 1,
+      "mu": 0.130455,
+      "strength": 0.605239,
+      "speed": 0.657092,
+      "offset": 0.004698,
+      "length": 0.380535,
+      "phase": 3,
+      "push": 3.037578,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T244",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000244,
+      "leg": 0,
+      "mu": 0.089977,
+      "strength": 0.490829,
+      "speed": 0.695978,
+      "offset": 0.009135,
+      "length": 0.277101,
+      "phase": 3,
+      "push": 13.86863,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T245",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000245,
+      "leg": 1,
+      "mu": 0.04189,
+      "strength": 0.46128,
+      "speed": 0.678622,
+      "offset": 0.000729,
+      "length": 0.280438,
+      "phase": 2,
+      "push": -7.999669,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T246",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000246,
+      "leg": 0,
+      "mu": 0.124465,
+      "strength": 0.576914,
+      "speed": 0.791512,
+      "offset": -0.033305,
+      "length": 0.399098,
+      "phase": -2,
+      "push": -11.34295,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T247",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000247,
+      "leg": 1,
+      "mu": 0.093604,
+      "strength": 0.500647,
+      "speed": 0.658079,
+      "offset": -0.026954,
+      "length": 0.289628,
+      "phase": 0,
+      "push": 14.216593,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T248",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000248,
+      "leg": 0,
+      "mu": 0.13214,
+      "strength": 0.392564,
+      "speed": 0.739131,
+      "offset": 0.002677,
+      "length": 0.260193,
+      "phase": 2,
+      "push": 3.215432,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T249",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000249,
+      "leg": 1,
+      "mu": 0.091937,
+      "strength": 0.532178,
+      "speed": 0.785978,
+      "offset": 0.028751,
+      "length": 0.366263,
+      "phase": 0,
+      "push": -14.681988,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T250",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000250,
+      "leg": 0,
+      "mu": 0.069445,
+      "strength": 0.543179,
+      "speed": 0.662001,
+      "offset": -0.025938,
+      "length": 0.362765,
+      "phase": 3,
+      "push": -1.276863,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T251",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000251,
+      "leg": 1,
+      "mu": 0.063182,
+      "strength": 0.567126,
+      "speed": 0.711988,
+      "offset": -0.015069,
+      "length": 0.267431,
+      "phase": 4,
+      "push": -8.533746,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T252",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000252,
+      "leg": 0,
+      "mu": 0.07086,
+      "strength": 0.590468,
+      "speed": 0.763225,
+      "offset": 0.021429,
+      "length": 0.3824,
+      "phase": -1,
+      "push": 16.37694,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T253",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000253,
+      "leg": 1,
+      "mu": 0.132091,
+      "strength": 0.618044,
+      "speed": 0.759321,
+      "offset": -0.012006,
+      "length": 0.297859,
+      "phase": 0,
+      "push": 12.779471,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T254",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000254,
+      "leg": 0,
+      "mu": 0.105561,
+      "strength": 0.579544,
+      "speed": 0.648139,
+      "offset": 0.000885,
+      "length": 0.333964,
+      "phase": -4,
+      "push": -1.53709,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "train",
+    "family": "T255",
+    "subtype": "iid",
+    "config": {
+      "seed": 1000255,
+      "leg": 1,
+      "mu": 0.050805,
+      "strength": 0.632693,
+      "speed": 0.706255,
+      "offset": 0.006339,
+      "length": 0.302579,
+      "phase": 2,
+      "push": -10.244361,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V000",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100000,
+      "leg": 0,
+      "mu": 0.106123,
+      "strength": 0.642828,
+      "speed": 0.701846,
+      "offset": -0.017716,
+      "length": 0.355889,
+      "phase": 3,
+      "push": -0.685947,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V001",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100001,
+      "leg": 1,
+      "mu": 0.071624,
+      "strength": 0.636486,
+      "speed": 0.650366,
+      "offset": -0.00809,
+      "length": 0.238965,
+      "phase": 1,
+      "push": -6.05495,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V002",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100002,
+      "leg": 0,
+      "mu": 0.034127,
+      "strength": 0.655298,
+      "speed": 0.803334,
+      "offset": -0.01322,
+      "length": 0.267465,
+      "phase": -4,
+      "push": 5.595654,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V003",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100003,
+      "leg": 1,
+      "mu": 0.097668,
+      "strength": 0.544127,
+      "speed": 0.711794,
+      "offset": -0.023237,
+      "length": 0.329841,
+      "phase": 4,
+      "push": -3.267461,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V004",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100004,
+      "leg": 0,
+      "mu": 0.043911,
+      "strength": 0.402499,
+      "speed": 0.769185,
+      "offset": -0.008977,
+      "length": 0.257514,
+      "phase": 0,
+      "push": 17.097052,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V005",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100005,
+      "leg": 1,
+      "mu": 0.030721,
+      "strength": 0.495344,
+      "speed": 0.6599,
+      "offset": 0.033988,
+      "length": 0.23879,
+      "phase": 0,
+      "push": -9.957916,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V006",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100006,
+      "leg": 0,
+      "mu": 0.099493,
+      "strength": 0.471701,
+      "speed": 0.751225,
+      "offset": 0.038799,
+      "length": 0.340646,
+      "phase": -3,
+      "push": 18.690227,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V007",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100007,
+      "leg": 1,
+      "mu": 0.095462,
+      "strength": 0.39644,
+      "speed": 0.802062,
+      "offset": -0.003999,
+      "length": 0.302648,
+      "phase": 4,
+      "push": -2.517355,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V008",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100008,
+      "leg": 0,
+      "mu": 0.048381,
+      "strength": 0.622194,
+      "speed": 0.71086,
+      "offset": -0.022269,
+      "length": 0.313027,
+      "phase": 2,
+      "push": 6.779428,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V009",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100009,
+      "leg": 1,
+      "mu": 0.069291,
+      "strength": 0.525542,
+      "speed": 0.670514,
+      "offset": -0.030694,
+      "length": 0.28181,
+      "phase": 2,
+      "push": 8.55015,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V010",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100010,
+      "leg": 0,
+      "mu": 0.091979,
+      "strength": 0.48967,
+      "speed": 0.706512,
+      "offset": 0.022824,
+      "length": 0.288903,
+      "phase": -3,
+      "push": 6.925598,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V011",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100011,
+      "leg": 1,
+      "mu": 0.06777,
+      "strength": 0.491202,
+      "speed": 0.723923,
+      "offset": -0.017837,
+      "length": 0.396802,
+      "phase": 4,
+      "push": -2.36809,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V012",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100012,
+      "leg": 0,
+      "mu": 0.098855,
+      "strength": 0.59928,
+      "speed": 0.699559,
+      "offset": 0.03847,
+      "length": 0.241687,
+      "phase": -2,
+      "push": -14.342379,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V013",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100013,
+      "leg": 1,
+      "mu": 0.033972,
+      "strength": 0.554896,
+      "speed": 0.629778,
+      "offset": -0.029217,
+      "length": 0.386553,
+      "phase": -3,
+      "push": -12.674563,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V014",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100014,
+      "leg": 0,
+      "mu": 0.139673,
+      "strength": 0.402181,
+      "speed": 0.684705,
+      "offset": -0.014365,
+      "length": 0.360663,
+      "phase": 3,
+      "push": 1.418531,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V015",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100015,
+      "leg": 1,
+      "mu": 0.114531,
+      "strength": 0.435915,
+      "speed": 0.77512,
+      "offset": 0.000855,
+      "length": 0.304991,
+      "phase": 2,
+      "push": -12.18216,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V016",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100016,
+      "leg": 0,
+      "mu": 0.061836,
+      "strength": 0.40418,
+      "speed": 0.796631,
+      "offset": 0.01955,
+      "length": 0.272836,
+      "phase": -3,
+      "push": -3.559225,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V017",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100017,
+      "leg": 1,
+      "mu": 0.126091,
+      "strength": 0.524598,
+      "speed": 0.717353,
+      "offset": -0.012681,
+      "length": 0.357604,
+      "phase": 2,
+      "push": 18.810189,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V018",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100018,
+      "leg": 0,
+      "mu": 0.072472,
+      "strength": 0.628074,
+      "speed": 0.754159,
+      "offset": -0.022558,
+      "length": 0.246722,
+      "phase": -4,
+      "push": -8.777328,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V019",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100019,
+      "leg": 1,
+      "mu": 0.126275,
+      "strength": 0.458739,
+      "speed": 0.684895,
+      "offset": 0.014189,
+      "length": 0.281381,
+      "phase": -2,
+      "push": -16.7199,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V020",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100020,
+      "leg": 0,
+      "mu": 0.108182,
+      "strength": 0.525601,
+      "speed": 0.71807,
+      "offset": -0.007451,
+      "length": 0.303529,
+      "phase": 1,
+      "push": 1.548229,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V021",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100021,
+      "leg": 1,
+      "mu": 0.131938,
+      "strength": 0.657435,
+      "speed": 0.684418,
+      "offset": -0.038123,
+      "length": 0.313818,
+      "phase": -4,
+      "push": -8.345098,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V022",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100022,
+      "leg": 0,
+      "mu": 0.105579,
+      "strength": 0.524888,
+      "speed": 0.792262,
+      "offset": 0.03672,
+      "length": 0.378007,
+      "phase": 3,
+      "push": -6.137534,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V023",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100023,
+      "leg": 1,
+      "mu": 0.046897,
+      "strength": 0.488528,
+      "speed": 0.666738,
+      "offset": -0.020042,
+      "length": 0.308976,
+      "phase": 0,
+      "push": -7.364218,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V024",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100024,
+      "leg": 0,
+      "mu": 0.135691,
+      "strength": 0.406011,
+      "speed": 0.655685,
+      "offset": 0.037913,
+      "length": 0.346208,
+      "phase": 4,
+      "push": -15.803638,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V025",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100025,
+      "leg": 1,
+      "mu": 0.112433,
+      "strength": 0.416609,
+      "speed": 0.748021,
+      "offset": 0.008246,
+      "length": 0.310419,
+      "phase": 4,
+      "push": 7.189643,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V026",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100026,
+      "leg": 0,
+      "mu": 0.095373,
+      "strength": 0.401863,
+      "speed": 0.633323,
+      "offset": -0.027578,
+      "length": 0.289296,
+      "phase": 2,
+      "push": 1.200418,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V027",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100027,
+      "leg": 1,
+      "mu": 0.13215,
+      "strength": 0.42187,
+      "speed": 0.809133,
+      "offset": 0.005014,
+      "length": 0.276874,
+      "phase": -1,
+      "push": -18.230778,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V028",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100028,
+      "leg": 0,
+      "mu": 0.085478,
+      "strength": 0.407123,
+      "speed": 0.663563,
+      "offset": 0.011367,
+      "length": 0.343127,
+      "phase": 0,
+      "push": -7.393601,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V029",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100029,
+      "leg": 1,
+      "mu": 0.124565,
+      "strength": 0.597594,
+      "speed": 0.808881,
+      "offset": 0.005405,
+      "length": 0.334588,
+      "phase": -4,
+      "push": -10.178166,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V030",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100030,
+      "leg": 0,
+      "mu": 0.107534,
+      "strength": 0.405879,
+      "speed": 0.796324,
+      "offset": 0.010044,
+      "length": 0.342161,
+      "phase": -1,
+      "push": 17.473996,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V031",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100031,
+      "leg": 1,
+      "mu": 0.067336,
+      "strength": 0.477622,
+      "speed": 0.784651,
+      "offset": 0.011043,
+      "length": 0.355716,
+      "phase": -4,
+      "push": 7.220422,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V032",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100032,
+      "leg": 0,
+      "mu": 0.115623,
+      "strength": 0.645492,
+      "speed": 0.670658,
+      "offset": -0.028249,
+      "length": 0.366531,
+      "phase": -1,
+      "push": -16.00263,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V033",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100033,
+      "leg": 1,
+      "mu": 0.096391,
+      "strength": 0.553684,
+      "speed": 0.710691,
+      "offset": 0.022878,
+      "length": 0.328599,
+      "phase": -2,
+      "push": -6.155629,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V034",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100034,
+      "leg": 0,
+      "mu": 0.061687,
+      "strength": 0.552972,
+      "speed": 0.655275,
+      "offset": -0.035392,
+      "length": 0.238202,
+      "phase": -4,
+      "push": 11.487521,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V035",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100035,
+      "leg": 1,
+      "mu": 0.095601,
+      "strength": 0.649603,
+      "speed": 0.790898,
+      "offset": -0.023407,
+      "length": 0.23128,
+      "phase": -1,
+      "push": 0.881864,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V036",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100036,
+      "leg": 0,
+      "mu": 0.075746,
+      "strength": 0.45632,
+      "speed": 0.620308,
+      "offset": 0.038304,
+      "length": 0.278705,
+      "phase": 3,
+      "push": 3.871968,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V037",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100037,
+      "leg": 1,
+      "mu": 0.112576,
+      "strength": 0.445001,
+      "speed": 0.627117,
+      "offset": 0.018883,
+      "length": 0.376093,
+      "phase": 0,
+      "push": 12.859339,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V038",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100038,
+      "leg": 0,
+      "mu": 0.1024,
+      "strength": 0.407949,
+      "speed": 0.774946,
+      "offset": 0.007379,
+      "length": 0.354362,
+      "phase": 0,
+      "push": 2.5074,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V039",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100039,
+      "leg": 1,
+      "mu": 0.102277,
+      "strength": 0.424352,
+      "speed": 0.64157,
+      "offset": 0.031494,
+      "length": 0.355479,
+      "phase": -4,
+      "push": -9.707869,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V040",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100040,
+      "leg": 0,
+      "mu": 0.072878,
+      "strength": 0.54701,
+      "speed": 0.799739,
+      "offset": -0.020506,
+      "length": 0.267736,
+      "phase": 0,
+      "push": 18.652671,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V041",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100041,
+      "leg": 1,
+      "mu": 0.117541,
+      "strength": 0.555458,
+      "speed": 0.655965,
+      "offset": 0.01739,
+      "length": 0.371968,
+      "phase": 0,
+      "push": 18.082116,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V042",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100042,
+      "leg": 0,
+      "mu": 0.055725,
+      "strength": 0.621588,
+      "speed": 0.737505,
+      "offset": -0.021648,
+      "length": 0.303729,
+      "phase": -3,
+      "push": 1.227625,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V043",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100043,
+      "leg": 1,
+      "mu": 0.113844,
+      "strength": 0.541695,
+      "speed": 0.726541,
+      "offset": -0.008988,
+      "length": 0.381575,
+      "phase": 3,
+      "push": 0.605884,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V044",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100044,
+      "leg": 0,
+      "mu": 0.060551,
+      "strength": 0.611848,
+      "speed": 0.63124,
+      "offset": -0.038281,
+      "length": 0.365358,
+      "phase": 4,
+      "push": 12.756675,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V045",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100045,
+      "leg": 1,
+      "mu": 0.095358,
+      "strength": 0.497469,
+      "speed": 0.670624,
+      "offset": -0.025382,
+      "length": 0.267636,
+      "phase": 1,
+      "push": -1.392579,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V046",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100046,
+      "leg": 0,
+      "mu": 0.109229,
+      "strength": 0.471986,
+      "speed": 0.673042,
+      "offset": -0.01893,
+      "length": 0.382124,
+      "phase": 1,
+      "push": -1.68981,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V047",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100047,
+      "leg": 1,
+      "mu": 0.036807,
+      "strength": 0.51371,
+      "speed": 0.737107,
+      "offset": 0.010608,
+      "length": 0.282001,
+      "phase": -2,
+      "push": -19.087992,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V048",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100048,
+      "leg": 0,
+      "mu": 0.094789,
+      "strength": 0.440083,
+      "speed": 0.677254,
+      "offset": 0.010027,
+      "length": 0.349023,
+      "phase": 0,
+      "push": -16.981276,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V049",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100049,
+      "leg": 1,
+      "mu": 0.053279,
+      "strength": 0.459382,
+      "speed": 0.808355,
+      "offset": 0.035343,
+      "length": 0.371131,
+      "phase": -4,
+      "push": -1.417719,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V050",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100050,
+      "leg": 0,
+      "mu": 0.087832,
+      "strength": 0.516815,
+      "speed": 0.74582,
+      "offset": -0.016667,
+      "length": 0.329644,
+      "phase": -3,
+      "push": -5.762238,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V051",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100051,
+      "leg": 1,
+      "mu": 0.07212,
+      "strength": 0.554789,
+      "speed": 0.625392,
+      "offset": 0.015518,
+      "length": 0.383743,
+      "phase": 1,
+      "push": -14.704154,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V052",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100052,
+      "leg": 0,
+      "mu": 0.129276,
+      "strength": 0.47162,
+      "speed": 0.815367,
+      "offset": 0.027682,
+      "length": 0.267253,
+      "phase": 4,
+      "push": 4.9102,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V053",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100053,
+      "leg": 1,
+      "mu": 0.053305,
+      "strength": 0.544812,
+      "speed": 0.681721,
+      "offset": 0.003234,
+      "length": 0.266298,
+      "phase": 4,
+      "push": 17.955837,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V054",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100054,
+      "leg": 0,
+      "mu": 0.053953,
+      "strength": 0.627571,
+      "speed": 0.763821,
+      "offset": -0.027757,
+      "length": 0.351326,
+      "phase": -1,
+      "push": -1.031883,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V055",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100055,
+      "leg": 1,
+      "mu": 0.123427,
+      "strength": 0.425227,
+      "speed": 0.668146,
+      "offset": 0.022369,
+      "length": 0.37977,
+      "phase": 3,
+      "push": -15.882767,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V056",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100056,
+      "leg": 0,
+      "mu": 0.032151,
+      "strength": 0.429487,
+      "speed": 0.643039,
+      "offset": -0.00849,
+      "length": 0.308639,
+      "phase": -4,
+      "push": 13.31188,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V057",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100057,
+      "leg": 1,
+      "mu": 0.030409,
+      "strength": 0.544101,
+      "speed": 0.629599,
+      "offset": 0.004625,
+      "length": 0.378723,
+      "phase": -3,
+      "push": -12.624934,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V058",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100058,
+      "leg": 0,
+      "mu": 0.108172,
+      "strength": 0.585726,
+      "speed": 0.624517,
+      "offset": -0.017666,
+      "length": 0.345147,
+      "phase": 3,
+      "push": -19.647563,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V059",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100059,
+      "leg": 1,
+      "mu": 0.129998,
+      "strength": 0.520825,
+      "speed": 0.749899,
+      "offset": -0.021282,
+      "length": 0.357125,
+      "phase": 4,
+      "push": 17.788522,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V060",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100060,
+      "leg": 0,
+      "mu": 0.129119,
+      "strength": 0.5115,
+      "speed": 0.650714,
+      "offset": -0.034531,
+      "length": 0.3582,
+      "phase": 4,
+      "push": -1.984603,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V061",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100061,
+      "leg": 1,
+      "mu": 0.113595,
+      "strength": 0.592263,
+      "speed": 0.727938,
+      "offset": 0.039467,
+      "length": 0.356632,
+      "phase": -4,
+      "push": -0.694866,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V062",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100062,
+      "leg": 0,
+      "mu": 0.124923,
+      "strength": 0.619541,
+      "speed": 0.645021,
+      "offset": 0.000907,
+      "length": 0.33549,
+      "phase": 1,
+      "push": -17.720926,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "val",
+    "family": "V063",
+    "subtype": "iid",
+    "config": {
+      "seed": 1100063,
+      "leg": 1,
+      "mu": 0.114703,
+      "strength": 0.590801,
+      "speed": 0.738295,
+      "offset": 0.016029,
+      "length": 0.303765,
+      "phase": -3,
+      "push": -2.040927,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E000",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200000,
+      "leg": 0,
+      "mu": 0.120672,
+      "strength": 0.577695,
+      "speed": 0.686178,
+      "offset": -0.001455,
+      "length": 0.323844,
+      "phase": -4,
+      "push": 5.62609,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E001",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200001,
+      "leg": 1,
+      "mu": 0.111862,
+      "strength": 0.615068,
+      "speed": 0.645579,
+      "offset": 0.039159,
+      "length": 0.328074,
+      "phase": 0,
+      "push": 17.470923,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E002",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200002,
+      "leg": 0,
+      "mu": 0.106915,
+      "strength": 0.602859,
+      "speed": 0.707811,
+      "offset": -0.00957,
+      "length": 0.341509,
+      "phase": 0,
+      "push": 8.030943,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E003",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200003,
+      "leg": 1,
+      "mu": 0.075463,
+      "strength": 0.434268,
+      "speed": 0.808733,
+      "offset": 0.02974,
+      "length": 0.352324,
+      "phase": 0,
+      "push": 0.312398,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E004",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200004,
+      "leg": 0,
+      "mu": 0.035255,
+      "strength": 0.636381,
+      "speed": 0.782093,
+      "offset": 0.001152,
+      "length": 0.268031,
+      "phase": -3,
+      "push": 6.322594,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E005",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200005,
+      "leg": 1,
+      "mu": 0.061734,
+      "strength": 0.429851,
+      "speed": 0.738935,
+      "offset": -0.024893,
+      "length": 0.336847,
+      "phase": 2,
+      "push": -1.473247,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E006",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200006,
+      "leg": 0,
+      "mu": 0.035634,
+      "strength": 0.615452,
+      "speed": 0.751748,
+      "offset": -0.000478,
+      "length": 0.352448,
+      "phase": 3,
+      "push": -8.390835,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E007",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200007,
+      "leg": 1,
+      "mu": 0.104832,
+      "strength": 0.54833,
+      "speed": 0.750612,
+      "offset": -0.013102,
+      "length": 0.321083,
+      "phase": 2,
+      "push": 17.407584,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E008",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200008,
+      "leg": 0,
+      "mu": 0.075239,
+      "strength": 0.533321,
+      "speed": 0.737118,
+      "offset": -0.034171,
+      "length": 0.313545,
+      "phase": 1,
+      "push": -12.824707,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E009",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200009,
+      "leg": 1,
+      "mu": 0.040383,
+      "strength": 0.477964,
+      "speed": 0.806093,
+      "offset": 0.03612,
+      "length": 0.290434,
+      "phase": 3,
+      "push": -15.858307,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E010",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200010,
+      "leg": 0,
+      "mu": 0.134865,
+      "strength": 0.6375,
+      "speed": 0.721238,
+      "offset": 0.000181,
+      "length": 0.285759,
+      "phase": 4,
+      "push": -11.75961,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E011",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200011,
+      "leg": 1,
+      "mu": 0.080697,
+      "strength": 0.435672,
+      "speed": 0.817829,
+      "offset": 0.001761,
+      "length": 0.328895,
+      "phase": -2,
+      "push": 7.887397,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E012",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200012,
+      "leg": 0,
+      "mu": 0.074441,
+      "strength": 0.609644,
+      "speed": 0.651532,
+      "offset": 0.033108,
+      "length": 0.363822,
+      "phase": 0,
+      "push": 3.581871,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E013",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200013,
+      "leg": 1,
+      "mu": 0.07098,
+      "strength": 0.480171,
+      "speed": 0.669463,
+      "offset": 0.020166,
+      "length": 0.391197,
+      "phase": 0,
+      "push": -2.831665,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E014",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200014,
+      "leg": 0,
+      "mu": 0.058864,
+      "strength": 0.461901,
+      "speed": 0.66848,
+      "offset": 0.038419,
+      "length": 0.293649,
+      "phase": -4,
+      "push": 14.593672,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E015",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200015,
+      "leg": 1,
+      "mu": 0.097991,
+      "strength": 0.567038,
+      "speed": 0.683161,
+      "offset": -0.005036,
+      "length": 0.388983,
+      "phase": 1,
+      "push": -11.15549,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E016",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200016,
+      "leg": 0,
+      "mu": 0.132888,
+      "strength": 0.426105,
+      "speed": 0.740549,
+      "offset": -0.006639,
+      "length": 0.369931,
+      "phase": -1,
+      "push": 7.067603,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E017",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200017,
+      "leg": 1,
+      "mu": 0.049016,
+      "strength": 0.563283,
+      "speed": 0.675309,
+      "offset": 0.001629,
+      "length": 0.352762,
+      "phase": -3,
+      "push": 11.133145,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E018",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200018,
+      "leg": 0,
+      "mu": 0.097329,
+      "strength": 0.505574,
+      "speed": 0.673811,
+      "offset": 0.008985,
+      "length": 0.291756,
+      "phase": 2,
+      "push": 7.111257,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E019",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200019,
+      "leg": 1,
+      "mu": 0.089358,
+      "strength": 0.423213,
+      "speed": 0.703947,
+      "offset": -0.012566,
+      "length": 0.347636,
+      "phase": -3,
+      "push": -18.042933,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E020",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200020,
+      "leg": 0,
+      "mu": 0.138057,
+      "strength": 0.59886,
+      "speed": 0.726531,
+      "offset": -0.00387,
+      "length": 0.375551,
+      "phase": -2,
+      "push": 15.460154,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E021",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200021,
+      "leg": 1,
+      "mu": 0.13358,
+      "strength": 0.559597,
+      "speed": 0.643408,
+      "offset": -0.021537,
+      "length": 0.319188,
+      "phase": 4,
+      "push": -13.114619,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E022",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200022,
+      "leg": 0,
+      "mu": 0.046692,
+      "strength": 0.392461,
+      "speed": 0.664343,
+      "offset": -0.016521,
+      "length": 0.266265,
+      "phase": 2,
+      "push": -17.45928,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E023",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200023,
+      "leg": 1,
+      "mu": 0.113476,
+      "strength": 0.40054,
+      "speed": 0.728442,
+      "offset": 0.014509,
+      "length": 0.294083,
+      "phase": 0,
+      "push": 14.263877,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E024",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200024,
+      "leg": 0,
+      "mu": 0.08839,
+      "strength": 0.592922,
+      "speed": 0.74847,
+      "offset": 0.034075,
+      "length": 0.389694,
+      "phase": 1,
+      "push": 18.864726,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E025",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200025,
+      "leg": 1,
+      "mu": 0.05184,
+      "strength": 0.403009,
+      "speed": 0.762938,
+      "offset": -0.005964,
+      "length": 0.305466,
+      "phase": -3,
+      "push": 10.914388,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E026",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200026,
+      "leg": 0,
+      "mu": 0.097494,
+      "strength": 0.545598,
+      "speed": 0.712751,
+      "offset": 0.026868,
+      "length": 0.244361,
+      "phase": 3,
+      "push": 2.911073,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E027",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200027,
+      "leg": 1,
+      "mu": 0.067304,
+      "strength": 0.614801,
+      "speed": 0.667456,
+      "offset": 0.018709,
+      "length": 0.293775,
+      "phase": 0,
+      "push": -17.831752,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E028",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200028,
+      "leg": 0,
+      "mu": 0.079483,
+      "strength": 0.472264,
+      "speed": 0.623466,
+      "offset": -0.036395,
+      "length": 0.251291,
+      "phase": -1,
+      "push": 4.212251,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E029",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200029,
+      "leg": 1,
+      "mu": 0.080672,
+      "strength": 0.656285,
+      "speed": 0.648551,
+      "offset": 0.021769,
+      "length": 0.347059,
+      "phase": -2,
+      "push": -7.156706,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E030",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200030,
+      "leg": 0,
+      "mu": 0.067163,
+      "strength": 0.491713,
+      "speed": 0.71163,
+      "offset": 0.008393,
+      "length": 0.371901,
+      "phase": 4,
+      "push": 15.904308,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E031",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200031,
+      "leg": 1,
+      "mu": 0.076279,
+      "strength": 0.541856,
+      "speed": 0.696421,
+      "offset": 0.027039,
+      "length": 0.34133,
+      "phase": 1,
+      "push": -7.752184,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E032",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200032,
+      "leg": 0,
+      "mu": 0.108069,
+      "strength": 0.403284,
+      "speed": 0.74219,
+      "offset": 0.02056,
+      "length": 0.25242,
+      "phase": -3,
+      "push": -1.371343,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E033",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200033,
+      "leg": 1,
+      "mu": 0.036522,
+      "strength": 0.429932,
+      "speed": 0.797556,
+      "offset": -0.002557,
+      "length": 0.28367,
+      "phase": 3,
+      "push": -10.671548,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E034",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200034,
+      "leg": 0,
+      "mu": 0.051878,
+      "strength": 0.546383,
+      "speed": 0.720551,
+      "offset": 0.01766,
+      "length": 0.24954,
+      "phase": 0,
+      "push": -9.902168,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E035",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200035,
+      "leg": 1,
+      "mu": 0.134614,
+      "strength": 0.629676,
+      "speed": 0.765603,
+      "offset": 0.037559,
+      "length": 0.274896,
+      "phase": -1,
+      "push": -9.43792,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E036",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200036,
+      "leg": 0,
+      "mu": 0.089187,
+      "strength": 0.590967,
+      "speed": 0.770911,
+      "offset": -0.027346,
+      "length": 0.262378,
+      "phase": -1,
+      "push": 11.794546,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E037",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200037,
+      "leg": 1,
+      "mu": 0.048126,
+      "strength": 0.576109,
+      "speed": 0.773087,
+      "offset": 0.035412,
+      "length": 0.368196,
+      "phase": 4,
+      "push": 19.429258,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E038",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200038,
+      "leg": 0,
+      "mu": 0.1398,
+      "strength": 0.591251,
+      "speed": 0.788694,
+      "offset": -0.013505,
+      "length": 0.351748,
+      "phase": 0,
+      "push": 13.713165,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E039",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200039,
+      "leg": 1,
+      "mu": 0.120938,
+      "strength": 0.538102,
+      "speed": 0.732553,
+      "offset": -0.011799,
+      "length": 0.366175,
+      "phase": 3,
+      "push": -5.929598,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E040",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200040,
+      "leg": 0,
+      "mu": 0.113821,
+      "strength": 0.457617,
+      "speed": 0.744729,
+      "offset": -0.001969,
+      "length": 0.39063,
+      "phase": -3,
+      "push": 19.601753,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E041",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200041,
+      "leg": 1,
+      "mu": 0.035853,
+      "strength": 0.528761,
+      "speed": 0.624303,
+      "offset": 0.027331,
+      "length": 0.346618,
+      "phase": 4,
+      "push": -2.94836,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E042",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200042,
+      "leg": 0,
+      "mu": 0.108332,
+      "strength": 0.569463,
+      "speed": 0.805978,
+      "offset": 0.025021,
+      "length": 0.326554,
+      "phase": 1,
+      "push": 0.727273,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E043",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200043,
+      "leg": 1,
+      "mu": 0.08447,
+      "strength": 0.462361,
+      "speed": 0.646746,
+      "offset": 0.010977,
+      "length": 0.320395,
+      "phase": -4,
+      "push": -9.289347,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E044",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200044,
+      "leg": 0,
+      "mu": 0.10025,
+      "strength": 0.561416,
+      "speed": 0.738529,
+      "offset": 0.016287,
+      "length": 0.266863,
+      "phase": 1,
+      "push": 16.466549,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E045",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200045,
+      "leg": 1,
+      "mu": 0.117281,
+      "strength": 0.417296,
+      "speed": 0.812515,
+      "offset": -0.001263,
+      "length": 0.345977,
+      "phase": -1,
+      "push": -4.300945,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E046",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200046,
+      "leg": 0,
+      "mu": 0.125035,
+      "strength": 0.567052,
+      "speed": 0.752309,
+      "offset": 0.022189,
+      "length": 0.326347,
+      "phase": 3,
+      "push": -7.248465,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E047",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200047,
+      "leg": 1,
+      "mu": 0.060595,
+      "strength": 0.647232,
+      "speed": 0.816994,
+      "offset": 0.006336,
+      "length": 0.305775,
+      "phase": 0,
+      "push": 10.8636,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E048",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200048,
+      "leg": 0,
+      "mu": 0.110166,
+      "strength": 0.400781,
+      "speed": 0.729932,
+      "offset": -0.015813,
+      "length": 0.361161,
+      "phase": -4,
+      "push": 1.954351,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E049",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200049,
+      "leg": 1,
+      "mu": 0.064935,
+      "strength": 0.410701,
+      "speed": 0.631311,
+      "offset": -0.038065,
+      "length": 0.291767,
+      "phase": -4,
+      "push": -9.918084,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E050",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200050,
+      "leg": 0,
+      "mu": 0.069265,
+      "strength": 0.546138,
+      "speed": 0.721652,
+      "offset": -0.028415,
+      "length": 0.361126,
+      "phase": -2,
+      "push": -12.100142,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E051",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200051,
+      "leg": 1,
+      "mu": 0.071001,
+      "strength": 0.554756,
+      "speed": 0.676396,
+      "offset": 0.004538,
+      "length": 0.343591,
+      "phase": 0,
+      "push": -13.508621,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E052",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200052,
+      "leg": 0,
+      "mu": 0.10621,
+      "strength": 0.583946,
+      "speed": 0.760008,
+      "offset": 0.001284,
+      "length": 0.278059,
+      "phase": -2,
+      "push": -3.859768,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E053",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200053,
+      "leg": 1,
+      "mu": 0.096172,
+      "strength": 0.656314,
+      "speed": 0.764735,
+      "offset": -0.033315,
+      "length": 0.367165,
+      "phase": 4,
+      "push": -17.396961,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E054",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200054,
+      "leg": 0,
+      "mu": 0.120579,
+      "strength": 0.653201,
+      "speed": 0.684866,
+      "offset": 0.009204,
+      "length": 0.2424,
+      "phase": 3,
+      "push": 17.021674,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E055",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200055,
+      "leg": 1,
+      "mu": 0.121047,
+      "strength": 0.520853,
+      "speed": 0.781198,
+      "offset": -0.028865,
+      "length": 0.387544,
+      "phase": -3,
+      "push": 19.993369,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E056",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200056,
+      "leg": 0,
+      "mu": 0.128622,
+      "strength": 0.632695,
+      "speed": 0.788455,
+      "offset": 0.035895,
+      "length": 0.388181,
+      "phase": -3,
+      "push": 5.830577,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E057",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200057,
+      "leg": 1,
+      "mu": 0.073843,
+      "strength": 0.556925,
+      "speed": 0.72655,
+      "offset": 0.002393,
+      "length": 0.360058,
+      "phase": 2,
+      "push": -2.982072,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E058",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200058,
+      "leg": 0,
+      "mu": 0.09863,
+      "strength": 0.645491,
+      "speed": 0.706182,
+      "offset": -0.003653,
+      "length": 0.235498,
+      "phase": 1,
+      "push": -5.931878,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E059",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200059,
+      "leg": 1,
+      "mu": 0.118829,
+      "strength": 0.518994,
+      "speed": 0.699255,
+      "offset": 0.012789,
+      "length": 0.359855,
+      "phase": 3,
+      "push": -18.646636,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E060",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200060,
+      "leg": 0,
+      "mu": 0.09929,
+      "strength": 0.595691,
+      "speed": 0.803578,
+      "offset": 0.032323,
+      "length": 0.299504,
+      "phase": -1,
+      "push": 1.312302,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E061",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200061,
+      "leg": 1,
+      "mu": 0.037237,
+      "strength": 0.494979,
+      "speed": 0.748467,
+      "offset": 0.00375,
+      "length": 0.25837,
+      "phase": -4,
+      "push": -8.516799,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E062",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200062,
+      "leg": 0,
+      "mu": 0.039402,
+      "strength": 0.392916,
+      "speed": 0.781314,
+      "offset": -0.018358,
+      "length": 0.37226,
+      "phase": -4,
+      "push": 16.664459,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E063",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200063,
+      "leg": 1,
+      "mu": 0.073321,
+      "strength": 0.431929,
+      "speed": 0.797517,
+      "offset": 0.034362,
+      "length": 0.328444,
+      "phase": -1,
+      "push": -6.76681,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E064",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200064,
+      "leg": 0,
+      "mu": 0.086122,
+      "strength": 0.543451,
+      "speed": 0.672073,
+      "offset": -0.015397,
+      "length": 0.284825,
+      "phase": 1,
+      "push": -18.180117,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E065",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200065,
+      "leg": 1,
+      "mu": 0.135792,
+      "strength": 0.612361,
+      "speed": 0.667635,
+      "offset": 0.037927,
+      "length": 0.350403,
+      "phase": -3,
+      "push": 19.525244,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E066",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200066,
+      "leg": 0,
+      "mu": 0.11288,
+      "strength": 0.463343,
+      "speed": 0.739442,
+      "offset": -0.012326,
+      "length": 0.317492,
+      "phase": -2,
+      "push": -6.979383,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E067",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200067,
+      "leg": 1,
+      "mu": 0.11134,
+      "strength": 0.547159,
+      "speed": 0.660998,
+      "offset": 0.039765,
+      "length": 0.381959,
+      "phase": 4,
+      "push": 17.270419,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E068",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200068,
+      "leg": 0,
+      "mu": 0.030829,
+      "strength": 0.600879,
+      "speed": 0.68169,
+      "offset": 0.023314,
+      "length": 0.241437,
+      "phase": -1,
+      "push": 13.081668,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E069",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200069,
+      "leg": 1,
+      "mu": 0.115701,
+      "strength": 0.525752,
+      "speed": 0.752846,
+      "offset": 0.023442,
+      "length": 0.31222,
+      "phase": 3,
+      "push": 17.357211,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E070",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200070,
+      "leg": 0,
+      "mu": 0.044937,
+      "strength": 0.402761,
+      "speed": 0.794415,
+      "offset": 0.033376,
+      "length": 0.234317,
+      "phase": -4,
+      "push": 15.591927,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E071",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200071,
+      "leg": 1,
+      "mu": 0.053505,
+      "strength": 0.509019,
+      "speed": 0.775533,
+      "offset": -0.00477,
+      "length": 0.23014,
+      "phase": -4,
+      "push": 16.641292,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E072",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200072,
+      "leg": 0,
+      "mu": 0.120648,
+      "strength": 0.404981,
+      "speed": 0.766722,
+      "offset": -0.016692,
+      "length": 0.280384,
+      "phase": -1,
+      "push": 9.523232,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E073",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200073,
+      "leg": 1,
+      "mu": 0.067075,
+      "strength": 0.479657,
+      "speed": 0.762652,
+      "offset": 0.031514,
+      "length": 0.274931,
+      "phase": 1,
+      "push": -15.235417,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E074",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200074,
+      "leg": 0,
+      "mu": 0.080749,
+      "strength": 0.436148,
+      "speed": 0.745289,
+      "offset": 0.015274,
+      "length": 0.359381,
+      "phase": 1,
+      "push": 10.041789,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E075",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200075,
+      "leg": 1,
+      "mu": 0.129871,
+      "strength": 0.647656,
+      "speed": 0.674012,
+      "offset": 0.027961,
+      "length": 0.348889,
+      "phase": 0,
+      "push": 11.462023,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E076",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200076,
+      "leg": 0,
+      "mu": 0.113909,
+      "strength": 0.530549,
+      "speed": 0.748054,
+      "offset": -0.039738,
+      "length": 0.295271,
+      "phase": -4,
+      "push": 16.206828,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E077",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200077,
+      "leg": 1,
+      "mu": 0.047853,
+      "strength": 0.49804,
+      "speed": 0.671738,
+      "offset": 0.004485,
+      "length": 0.246276,
+      "phase": -3,
+      "push": -17.112903,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E078",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200078,
+      "leg": 0,
+      "mu": 0.044392,
+      "strength": 0.588766,
+      "speed": 0.636597,
+      "offset": 0.021891,
+      "length": 0.389016,
+      "phase": -3,
+      "push": -3.039561,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E079",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200079,
+      "leg": 1,
+      "mu": 0.097917,
+      "strength": 0.58385,
+      "speed": 0.745096,
+      "offset": -0.009871,
+      "length": 0.253607,
+      "phase": -3,
+      "push": 13.045316,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E080",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200080,
+      "leg": 0,
+      "mu": 0.10305,
+      "strength": 0.632785,
+      "speed": 0.702323,
+      "offset": 0.018172,
+      "length": 0.274412,
+      "phase": 0,
+      "push": 11.00964,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E081",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200081,
+      "leg": 1,
+      "mu": 0.115771,
+      "strength": 0.644523,
+      "speed": 0.762756,
+      "offset": -0.021323,
+      "length": 0.372839,
+      "phase": -1,
+      "push": -3.121073,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E082",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200082,
+      "leg": 0,
+      "mu": 0.107383,
+      "strength": 0.601198,
+      "speed": 0.800674,
+      "offset": -0.012341,
+      "length": 0.281464,
+      "phase": -3,
+      "push": -18.643465,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E083",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200083,
+      "leg": 1,
+      "mu": 0.07448,
+      "strength": 0.600566,
+      "speed": 0.649196,
+      "offset": 0.007638,
+      "length": 0.231422,
+      "phase": -2,
+      "push": -4.409039,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E084",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200084,
+      "leg": 0,
+      "mu": 0.038477,
+      "strength": 0.488095,
+      "speed": 0.626977,
+      "offset": -0.032833,
+      "length": 0.26001,
+      "phase": -2,
+      "push": -7.716559,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E085",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200085,
+      "leg": 1,
+      "mu": 0.092206,
+      "strength": 0.442666,
+      "speed": 0.674808,
+      "offset": 0.012455,
+      "length": 0.312876,
+      "phase": -3,
+      "push": -17.045367,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E086",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200086,
+      "leg": 0,
+      "mu": 0.102356,
+      "strength": 0.403014,
+      "speed": 0.803913,
+      "offset": 0.039451,
+      "length": 0.242403,
+      "phase": -4,
+      "push": -11.659013,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E087",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200087,
+      "leg": 1,
+      "mu": 0.103535,
+      "strength": 0.427462,
+      "speed": 0.642936,
+      "offset": -0.007679,
+      "length": 0.321572,
+      "phase": -2,
+      "push": 9.524158,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E088",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200088,
+      "leg": 0,
+      "mu": 0.0648,
+      "strength": 0.45327,
+      "speed": 0.638202,
+      "offset": -0.027284,
+      "length": 0.396757,
+      "phase": -2,
+      "push": -0.98625,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E089",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200089,
+      "leg": 1,
+      "mu": 0.076433,
+      "strength": 0.432716,
+      "speed": 0.628251,
+      "offset": -0.024355,
+      "length": 0.333933,
+      "phase": -3,
+      "push": 4.05442,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E090",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200090,
+      "leg": 0,
+      "mu": 0.100811,
+      "strength": 0.612563,
+      "speed": 0.799689,
+      "offset": 0.031437,
+      "length": 0.326533,
+      "phase": 4,
+      "push": 12.267235,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E091",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200091,
+      "leg": 1,
+      "mu": 0.086858,
+      "strength": 0.469849,
+      "speed": 0.694363,
+      "offset": -0.033735,
+      "length": 0.291875,
+      "phase": 2,
+      "push": -15.57214,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E092",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200092,
+      "leg": 0,
+      "mu": 0.063763,
+      "strength": 0.595967,
+      "speed": 0.652981,
+      "offset": -0.034531,
+      "length": 0.365182,
+      "phase": -1,
+      "push": -6.479607,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E093",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200093,
+      "leg": 1,
+      "mu": 0.109279,
+      "strength": 0.448408,
+      "speed": 0.714888,
+      "offset": 0.026518,
+      "length": 0.28291,
+      "phase": -2,
+      "push": 3.996588,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E094",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200094,
+      "leg": 0,
+      "mu": 0.06384,
+      "strength": 0.592862,
+      "speed": 0.728938,
+      "offset": 0.00904,
+      "length": 0.287479,
+      "phase": 3,
+      "push": 18.290076,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "test",
+    "family": "E095",
+    "subtype": "iid",
+    "config": {
+      "seed": 1200095,
+      "leg": 1,
+      "mu": 0.104697,
+      "strength": 0.455968,
+      "speed": 0.775103,
+      "offset": -0.024082,
+      "length": 0.268388,
+      "phase": -1,
+      "push": -2.299187,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X000",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300000,
+      "leg": 0,
+      "mu": 0.038022,
+      "strength": 0.461203,
+      "speed": 0.750597,
+      "offset": -0.015256,
+      "length": 0.361106,
+      "phase": 1,
+      "push": -10.606294,
+      "drift": -0.165899,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X001",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300001,
+      "leg": 1,
+      "mu": 0.101568,
+      "strength": 0.559163,
+      "speed": 0.646861,
+      "offset": -0.013057,
+      "length": 0.312845,
+      "phase": 0,
+      "push": -16.656433,
+      "drift": -0.188685,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X002",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300002,
+      "leg": 0,
+      "mu": 0.018104,
+      "strength": 0.13947,
+      "speed": 0.77437,
+      "offset": 0.031411,
+      "length": 0.375005,
+      "phase": -1,
+      "push": 8.854438,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X003",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300003,
+      "leg": 1,
+      "mu": 0.02495,
+      "strength": 0.148732,
+      "speed": 0.665243,
+      "offset": -0.021999,
+      "length": 0.29426,
+      "phase": 2,
+      "push": 5.824202,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X004",
+    "subtype": "location",
+    "config": {
+      "seed": 1300004,
+      "leg": 0,
+      "mu": 0.056883,
+      "strength": 0.52931,
+      "speed": 0.730754,
+      "offset": -0.066041,
+      "length": 0.370318,
+      "phase": 0,
+      "push": 12.36696,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X005",
+    "subtype": "location",
+    "config": {
+      "seed": 1300005,
+      "leg": 1,
+      "mu": 0.074201,
+      "strength": 0.55007,
+      "speed": 0.705461,
+      "offset": -0.084985,
+      "length": 0.373443,
+      "phase": 3,
+      "push": -4.680452,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X006",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300006,
+      "leg": 2,
+      "mu": 0.065945,
+      "strength": 0.471731,
+      "speed": 0.662204,
+      "offset": -0.023888,
+      "length": 0.343226,
+      "phase": -1,
+      "push": 6.730776,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X007",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300007,
+      "leg": 3,
+      "mu": 0.117298,
+      "strength": 0.514502,
+      "speed": 0.787074,
+      "offset": -0.02607,
+      "length": 0.315711,
+      "phase": 2,
+      "push": 7.440671,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X008",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300008,
+      "leg": 0,
+      "mu": 0.093318,
+      "strength": 0.501354,
+      "speed": 0.759037,
+      "offset": 0.016208,
+      "length": 0.254792,
+      "phase": 1,
+      "push": -0.219824,
+      "drift": 0.152714,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X009",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300009,
+      "leg": 1,
+      "mu": 0.119684,
+      "strength": 0.463823,
+      "speed": 0.643531,
+      "offset": 0.004285,
+      "length": 0.250043,
+      "phase": 3,
+      "push": 9.675465,
+      "drift": 0.136596,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X010",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300010,
+      "leg": 0,
+      "mu": 0.020649,
+      "strength": 0.185467,
+      "speed": 0.700367,
+      "offset": -0.020695,
+      "length": 0.344957,
+      "phase": 3,
+      "push": -19.034054,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X011",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300011,
+      "leg": 1,
+      "mu": 0.012169,
+      "strength": 0.191564,
+      "speed": 0.81571,
+      "offset": 0.028031,
+      "length": 0.377175,
+      "phase": 3,
+      "push": -16.05843,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X012",
+    "subtype": "location",
+    "config": {
+      "seed": 1300012,
+      "leg": 0,
+      "mu": 0.065884,
+      "strength": 0.608277,
+      "speed": 0.812279,
+      "offset": 0.060143,
+      "length": 0.309117,
+      "phase": 0,
+      "push": -19.310207,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X013",
+    "subtype": "location",
+    "config": {
+      "seed": 1300013,
+      "leg": 1,
+      "mu": 0.038003,
+      "strength": 0.607583,
+      "speed": 0.769518,
+      "offset": 0.06553,
+      "length": 0.304802,
+      "phase": -2,
+      "push": -17.793714,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X014",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300014,
+      "leg": 2,
+      "mu": 0.045906,
+      "strength": 0.409972,
+      "speed": 0.711846,
+      "offset": 0.016363,
+      "length": 0.316827,
+      "phase": 2,
+      "push": 16.217285,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X015",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300015,
+      "leg": 3,
+      "mu": 0.12074,
+      "strength": 0.427845,
+      "speed": 0.766796,
+      "offset": -0.031048,
+      "length": 0.311109,
+      "phase": 0,
+      "push": 10.391012,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X016",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300016,
+      "leg": 0,
+      "mu": 0.071069,
+      "strength": 0.639347,
+      "speed": 0.675454,
+      "offset": 0.015289,
+      "length": 0.232143,
+      "phase": 2,
+      "push": 7.419353,
+      "drift": -0.176103,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X017",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300017,
+      "leg": 1,
+      "mu": 0.074515,
+      "strength": 0.646506,
+      "speed": 0.699148,
+      "offset": 0.000449,
+      "length": 0.317128,
+      "phase": -3,
+      "push": -8.381961,
+      "drift": -0.159858,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X018",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300018,
+      "leg": 0,
+      "mu": 0.014099,
+      "strength": 0.156226,
+      "speed": 0.752183,
+      "offset": 0.033502,
+      "length": 0.270581,
+      "phase": -1,
+      "push": -6.858043,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X019",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300019,
+      "leg": 1,
+      "mu": 0.012611,
+      "strength": 0.203987,
+      "speed": 0.782393,
+      "offset": -0.01252,
+      "length": 0.356792,
+      "phase": 4,
+      "push": -13.659751,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X020",
+    "subtype": "location",
+    "config": {
+      "seed": 1300020,
+      "leg": 0,
+      "mu": 0.068857,
+      "strength": 0.631302,
+      "speed": 0.691153,
+      "offset": -0.058253,
+      "length": 0.272096,
+      "phase": 0,
+      "push": 18.661955,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X021",
+    "subtype": "location",
+    "config": {
+      "seed": 1300021,
+      "leg": 1,
+      "mu": 0.112665,
+      "strength": 0.569657,
+      "speed": 0.737167,
+      "offset": -0.07614,
+      "length": 0.296989,
+      "phase": 4,
+      "push": -0.091807,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X022",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300022,
+      "leg": 2,
+      "mu": 0.108575,
+      "strength": 0.643012,
+      "speed": 0.780186,
+      "offset": -0.017252,
+      "length": 0.31317,
+      "phase": 4,
+      "push": -12.256638,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X023",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300023,
+      "leg": 3,
+      "mu": 0.121866,
+      "strength": 0.558544,
+      "speed": 0.713271,
+      "offset": 0.010871,
+      "length": 0.271903,
+      "phase": 1,
+      "push": 12.359479,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X024",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300024,
+      "leg": 0,
+      "mu": 0.103055,
+      "strength": 0.444493,
+      "speed": 0.778596,
+      "offset": 0.020118,
+      "length": 0.396273,
+      "phase": -1,
+      "push": 9.616972,
+      "drift": 0.183383,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X025",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300025,
+      "leg": 1,
+      "mu": 0.095192,
+      "strength": 0.636403,
+      "speed": 0.637281,
+      "offset": -0.026292,
+      "length": 0.235839,
+      "phase": -1,
+      "push": -11.010018,
+      "drift": 0.13714,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X026",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300026,
+      "leg": 0,
+      "mu": 0.026285,
+      "strength": 0.127954,
+      "speed": 0.778212,
+      "offset": -0.00797,
+      "length": 0.358818,
+      "phase": 3,
+      "push": -1.64177,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X027",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300027,
+      "leg": 1,
+      "mu": 0.018857,
+      "strength": 0.172073,
+      "speed": 0.773679,
+      "offset": -0.01029,
+      "length": 0.235156,
+      "phase": -4,
+      "push": -6.614001,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X028",
+    "subtype": "location",
+    "config": {
+      "seed": 1300028,
+      "leg": 0,
+      "mu": 0.067899,
+      "strength": 0.565663,
+      "speed": 0.74303,
+      "offset": 0.076898,
+      "length": 0.3736,
+      "phase": -4,
+      "push": -1.479783,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X029",
+    "subtype": "location",
+    "config": {
+      "seed": 1300029,
+      "leg": 1,
+      "mu": 0.122125,
+      "strength": 0.58131,
+      "speed": 0.73419,
+      "offset": 0.07588,
+      "length": 0.363998,
+      "phase": 2,
+      "push": -19.446482,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X030",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300030,
+      "leg": 2,
+      "mu": 0.068677,
+      "strength": 0.624,
+      "speed": 0.759962,
+      "offset": 0.030155,
+      "length": 0.387126,
+      "phase": 3,
+      "push": 9.126275,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X031",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300031,
+      "leg": 3,
+      "mu": 0.07376,
+      "strength": 0.447329,
+      "speed": 0.649064,
+      "offset": 0.012133,
+      "length": 0.273857,
+      "phase": 4,
+      "push": -9.560043,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X032",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300032,
+      "leg": 0,
+      "mu": 0.127128,
+      "strength": 0.526594,
+      "speed": 0.653537,
+      "offset": 0.02965,
+      "length": 0.317645,
+      "phase": -1,
+      "push": -1.209623,
+      "drift": -0.184559,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X033",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300033,
+      "leg": 1,
+      "mu": 0.094811,
+      "strength": 0.4315,
+      "speed": 0.780392,
+      "offset": -0.005935,
+      "length": 0.354083,
+      "phase": 2,
+      "push": 12.866083,
+      "drift": -0.178277,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X034",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300034,
+      "leg": 0,
+      "mu": 0.01683,
+      "strength": 0.182333,
+      "speed": 0.621328,
+      "offset": -0.016647,
+      "length": 0.291015,
+      "phase": 1,
+      "push": -6.348977,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X035",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300035,
+      "leg": 1,
+      "mu": 0.014643,
+      "strength": 0.162235,
+      "speed": 0.630084,
+      "offset": -0.031504,
+      "length": 0.331802,
+      "phase": 2,
+      "push": -10.120737,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X036",
+    "subtype": "location",
+    "config": {
+      "seed": 1300036,
+      "leg": 0,
+      "mu": 0.128997,
+      "strength": 0.594706,
+      "speed": 0.779613,
+      "offset": -0.070374,
+      "length": 0.313659,
+      "phase": -4,
+      "push": 6.977012,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X037",
+    "subtype": "location",
+    "config": {
+      "seed": 1300037,
+      "leg": 1,
+      "mu": 0.033734,
+      "strength": 0.595292,
+      "speed": 0.807961,
+      "offset": -0.066973,
+      "length": 0.309545,
+      "phase": -4,
+      "push": 10.656296,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X038",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300038,
+      "leg": 2,
+      "mu": 0.103864,
+      "strength": 0.462752,
+      "speed": 0.699665,
+      "offset": 0.027599,
+      "length": 0.346313,
+      "phase": -3,
+      "push": 16.837299,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X039",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300039,
+      "leg": 3,
+      "mu": 0.108312,
+      "strength": 0.484219,
+      "speed": 0.693716,
+      "offset": -0.001959,
+      "length": 0.399747,
+      "phase": -1,
+      "push": 0.859274,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X040",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300040,
+      "leg": 0,
+      "mu": 0.067441,
+      "strength": 0.528419,
+      "speed": 0.763844,
+      "offset": -0.004547,
+      "length": 0.395416,
+      "phase": -1,
+      "push": -10.872227,
+      "drift": 0.159153,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X041",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300041,
+      "leg": 1,
+      "mu": 0.043121,
+      "strength": 0.557136,
+      "speed": 0.692875,
+      "offset": 0.034767,
+      "length": 0.312539,
+      "phase": -3,
+      "push": -8.323197,
+      "drift": 0.171055,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X042",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300042,
+      "leg": 0,
+      "mu": 0.019314,
+      "strength": 0.173944,
+      "speed": 0.732948,
+      "offset": 0.025125,
+      "length": 0.262969,
+      "phase": 1,
+      "push": -0.407608,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X043",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300043,
+      "leg": 1,
+      "mu": 0.019688,
+      "strength": 0.136179,
+      "speed": 0.781682,
+      "offset": 0.003082,
+      "length": 0.340998,
+      "phase": -4,
+      "push": -16.324084,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X044",
+    "subtype": "location",
+    "config": {
+      "seed": 1300044,
+      "leg": 0,
+      "mu": 0.091252,
+      "strength": 0.473846,
+      "speed": 0.723015,
+      "offset": 0.091521,
+      "length": 0.335554,
+      "phase": 0,
+      "push": 17.815209,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X045",
+    "subtype": "location",
+    "config": {
+      "seed": 1300045,
+      "leg": 1,
+      "mu": 0.037126,
+      "strength": 0.578819,
+      "speed": 0.775382,
+      "offset": 0.069754,
+      "length": 0.298759,
+      "phase": 0,
+      "push": 6.782956,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X046",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300046,
+      "leg": 2,
+      "mu": 0.037799,
+      "strength": 0.564779,
+      "speed": 0.655463,
+      "offset": -0.016345,
+      "length": 0.390329,
+      "phase": 4,
+      "push": 4.719905,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X047",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300047,
+      "leg": 3,
+      "mu": 0.13076,
+      "strength": 0.463526,
+      "speed": 0.643794,
+      "offset": 0.032803,
+      "length": 0.354239,
+      "phase": -4,
+      "push": -8.103134,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X048",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300048,
+      "leg": 0,
+      "mu": 0.134276,
+      "strength": 0.626455,
+      "speed": 0.681227,
+      "offset": 0.031078,
+      "length": 0.36366,
+      "phase": 1,
+      "push": -19.864453,
+      "drift": -0.147774,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X049",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300049,
+      "leg": 1,
+      "mu": 0.08901,
+      "strength": 0.539186,
+      "speed": 0.626201,
+      "offset": 0.004889,
+      "length": 0.337408,
+      "phase": 1,
+      "push": -15.053032,
+      "drift": -0.168524,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X050",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300050,
+      "leg": 0,
+      "mu": 0.026826,
+      "strength": 0.208066,
+      "speed": 0.665019,
+      "offset": -0.02475,
+      "length": 0.390605,
+      "phase": -1,
+      "push": 1.546783,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X051",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300051,
+      "leg": 1,
+      "mu": 0.020463,
+      "strength": 0.187373,
+      "speed": 0.732827,
+      "offset": -0.039231,
+      "length": 0.285501,
+      "phase": 0,
+      "push": -13.7563,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X052",
+    "subtype": "location",
+    "config": {
+      "seed": 1300052,
+      "leg": 0,
+      "mu": 0.076417,
+      "strength": 0.565931,
+      "speed": 0.709202,
+      "offset": -0.090276,
+      "length": 0.232994,
+      "phase": 0,
+      "push": -15.635886,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X053",
+    "subtype": "location",
+    "config": {
+      "seed": 1300053,
+      "leg": 1,
+      "mu": 0.110099,
+      "strength": 0.562607,
+      "speed": 0.625686,
+      "offset": -0.068328,
+      "length": 0.391246,
+      "phase": -1,
+      "push": 12.778129,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X054",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300054,
+      "leg": 2,
+      "mu": 0.094058,
+      "strength": 0.560392,
+      "speed": 0.791817,
+      "offset": -0.002898,
+      "length": 0.326811,
+      "phase": 0,
+      "push": -7.809565,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X055",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300055,
+      "leg": 3,
+      "mu": 0.126643,
+      "strength": 0.633633,
+      "speed": 0.751793,
+      "offset": 0.034551,
+      "length": 0.266713,
+      "phase": -3,
+      "push": 17.091759,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X056",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300056,
+      "leg": 0,
+      "mu": 0.091186,
+      "strength": 0.452088,
+      "speed": 0.801466,
+      "offset": -0.019476,
+      "length": 0.275538,
+      "phase": 4,
+      "push": -18.330886,
+      "drift": 0.158989,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X057",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300057,
+      "leg": 1,
+      "mu": 0.045362,
+      "strength": 0.490672,
+      "speed": 0.63128,
+      "offset": -0.0257,
+      "length": 0.300627,
+      "phase": -3,
+      "push": -14.067056,
+      "drift": 0.137863,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X058",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300058,
+      "leg": 0,
+      "mu": 0.024597,
+      "strength": 0.138125,
+      "speed": 0.788555,
+      "offset": 0.023762,
+      "length": 0.310611,
+      "phase": 2,
+      "push": 12.349949,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X059",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300059,
+      "leg": 1,
+      "mu": 0.01513,
+      "strength": 0.180653,
+      "speed": 0.732281,
+      "offset": -0.02614,
+      "length": 0.252659,
+      "phase": -4,
+      "push": -6.037854,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X060",
+    "subtype": "location",
+    "config": {
+      "seed": 1300060,
+      "leg": 0,
+      "mu": 0.084206,
+      "strength": 0.574614,
+      "speed": 0.782981,
+      "offset": 0.090395,
+      "length": 0.264047,
+      "phase": 2,
+      "push": 11.42814,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X061",
+    "subtype": "location",
+    "config": {
+      "seed": 1300061,
+      "leg": 1,
+      "mu": 0.088031,
+      "strength": 0.605502,
+      "speed": 0.752003,
+      "offset": 0.090881,
+      "length": 0.36169,
+      "phase": 0,
+      "push": -4.390124,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X062",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300062,
+      "leg": 2,
+      "mu": 0.074592,
+      "strength": 0.545769,
+      "speed": 0.68062,
+      "offset": 0.008221,
+      "length": 0.300036,
+      "phase": 1,
+      "push": 6.448971,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X063",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300063,
+      "leg": 3,
+      "mu": 0.091464,
+      "strength": 0.435333,
+      "speed": 0.817191,
+      "offset": 0.030861,
+      "length": 0.345025,
+      "phase": 4,
+      "push": -5.417372,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X064",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300064,
+      "leg": 0,
+      "mu": 0.03441,
+      "strength": 0.645551,
+      "speed": 0.781031,
+      "offset": -0.010773,
+      "length": 0.31278,
+      "phase": 2,
+      "push": 5.167349,
+      "drift": -0.15449,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X065",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300065,
+      "leg": 1,
+      "mu": 0.132805,
+      "strength": 0.404416,
+      "speed": 0.694443,
+      "offset": 0.020173,
+      "length": 0.394519,
+      "phase": -2,
+      "push": 8.931967,
+      "drift": -0.154273,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X066",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300066,
+      "leg": 0,
+      "mu": 0.022529,
+      "strength": 0.146239,
+      "speed": 0.682919,
+      "offset": 0.031902,
+      "length": 0.317225,
+      "phase": 4,
+      "push": -12.336958,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X067",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300067,
+      "leg": 1,
+      "mu": 0.020985,
+      "strength": 0.16974,
+      "speed": 0.658866,
+      "offset": 0.027014,
+      "length": 0.296045,
+      "phase": 0,
+      "push": 2.228641,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X068",
+    "subtype": "location",
+    "config": {
+      "seed": 1300068,
+      "leg": 0,
+      "mu": 0.081531,
+      "strength": 0.58259,
+      "speed": 0.72946,
+      "offset": -0.073449,
+      "length": 0.348281,
+      "phase": 3,
+      "push": -4.482907,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X069",
+    "subtype": "location",
+    "config": {
+      "seed": 1300069,
+      "leg": 1,
+      "mu": 0.114432,
+      "strength": 0.414151,
+      "speed": 0.728902,
+      "offset": -0.060811,
+      "length": 0.262249,
+      "phase": -3,
+      "push": 1.537928,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X070",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300070,
+      "leg": 2,
+      "mu": 0.049053,
+      "strength": 0.536749,
+      "speed": 0.802622,
+      "offset": 0.033777,
+      "length": 0.324854,
+      "phase": 0,
+      "push": 7.337226,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X071",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300071,
+      "leg": 3,
+      "mu": 0.044814,
+      "strength": 0.596112,
+      "speed": 0.623194,
+      "offset": 0.006903,
+      "length": 0.33798,
+      "phase": -1,
+      "push": 3.548868,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X072",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300072,
+      "leg": 0,
+      "mu": 0.094727,
+      "strength": 0.398505,
+      "speed": 0.678353,
+      "offset": -0.026487,
+      "length": 0.377751,
+      "phase": 4,
+      "push": -5.171089,
+      "drift": 0.166842,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X073",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300073,
+      "leg": 1,
+      "mu": 0.042437,
+      "strength": 0.579222,
+      "speed": 0.669297,
+      "offset": -0.032453,
+      "length": 0.377797,
+      "phase": 4,
+      "push": -1.269434,
+      "drift": 0.13087,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X074",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300074,
+      "leg": 0,
+      "mu": 0.02203,
+      "strength": 0.193999,
+      "speed": 0.644908,
+      "offset": 0.00875,
+      "length": 0.230808,
+      "phase": 3,
+      "push": -11.276841,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X075",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300075,
+      "leg": 1,
+      "mu": 0.021875,
+      "strength": 0.157637,
+      "speed": 0.790607,
+      "offset": -0.025722,
+      "length": 0.337041,
+      "phase": 0,
+      "push": -8.272891,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X076",
+    "subtype": "location",
+    "config": {
+      "seed": 1300076,
+      "leg": 0,
+      "mu": 0.122914,
+      "strength": 0.459675,
+      "speed": 0.72419,
+      "offset": 0.059499,
+      "length": 0.32665,
+      "phase": -2,
+      "push": -0.172013,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X077",
+    "subtype": "location",
+    "config": {
+      "seed": 1300077,
+      "leg": 1,
+      "mu": 0.050119,
+      "strength": 0.579099,
+      "speed": 0.645722,
+      "offset": 0.077813,
+      "length": 0.371225,
+      "phase": -2,
+      "push": -13.422213,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X078",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300078,
+      "leg": 2,
+      "mu": 0.115263,
+      "strength": 0.414008,
+      "speed": 0.758934,
+      "offset": 0.015815,
+      "length": 0.271991,
+      "phase": 4,
+      "push": 13.266545,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X079",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300079,
+      "leg": 3,
+      "mu": 0.065816,
+      "strength": 0.391541,
+      "speed": 0.751275,
+      "offset": 0.036551,
+      "length": 0.388376,
+      "phase": -3,
+      "push": 14.033753,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X080",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300080,
+      "leg": 0,
+      "mu": 0.055311,
+      "strength": 0.631024,
+      "speed": 0.661837,
+      "offset": -0.005862,
+      "length": 0.333325,
+      "phase": 2,
+      "push": 12.581607,
+      "drift": -0.13983,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X081",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300081,
+      "leg": 1,
+      "mu": 0.122669,
+      "strength": 0.599011,
+      "speed": 0.813314,
+      "offset": 0.036642,
+      "length": 0.298342,
+      "phase": 3,
+      "push": -3.252081,
+      "drift": -0.181342,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X082",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300082,
+      "leg": 0,
+      "mu": 0.028215,
+      "strength": 0.164768,
+      "speed": 0.687805,
+      "offset": 0.026228,
+      "length": 0.339642,
+      "phase": -2,
+      "push": 4.297783,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X083",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300083,
+      "leg": 1,
+      "mu": 0.023931,
+      "strength": 0.128743,
+      "speed": 0.685197,
+      "offset": -0.004782,
+      "length": 0.360542,
+      "phase": -2,
+      "push": 9.657754,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X084",
+    "subtype": "location",
+    "config": {
+      "seed": 1300084,
+      "leg": 0,
+      "mu": 0.063457,
+      "strength": 0.642102,
+      "speed": 0.626329,
+      "offset": -0.075521,
+      "length": 0.25443,
+      "phase": -2,
+      "push": -10.788849,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X085",
+    "subtype": "location",
+    "config": {
+      "seed": 1300085,
+      "leg": 1,
+      "mu": 0.0667,
+      "strength": 0.601574,
+      "speed": 0.73056,
+      "offset": -0.066402,
+      "length": 0.376396,
+      "phase": -3,
+      "push": 9.376329,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X086",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300086,
+      "leg": 2,
+      "mu": 0.11348,
+      "strength": 0.640447,
+      "speed": 0.808989,
+      "offset": 0.005189,
+      "length": 0.325438,
+      "phase": -1,
+      "push": -16.026268,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X087",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300087,
+      "leg": 3,
+      "mu": 0.049878,
+      "strength": 0.562703,
+      "speed": 0.773394,
+      "offset": -0.017073,
+      "length": 0.26399,
+      "phase": -4,
+      "push": -12.453368,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X088",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300088,
+      "leg": 0,
+      "mu": 0.106778,
+      "strength": 0.619603,
+      "speed": 0.784856,
+      "offset": -0.035594,
+      "length": 0.273861,
+      "phase": 4,
+      "push": -7.895634,
+      "drift": 0.18128,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X089",
+    "subtype": "drift",
+    "config": {
+      "seed": 1300089,
+      "leg": 1,
+      "mu": 0.079111,
+      "strength": 0.648234,
+      "speed": 0.705482,
+      "offset": 0.005502,
+      "length": 0.339858,
+      "phase": 4,
+      "push": -8.291715,
+      "drift": 0.140046,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X090",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300090,
+      "leg": 0,
+      "mu": 0.016297,
+      "strength": 0.136754,
+      "speed": 0.663184,
+      "offset": 0.025398,
+      "length": 0.233595,
+      "phase": 4,
+      "push": 16.304599,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X091",
+    "subtype": "severe",
+    "config": {
+      "seed": 1300091,
+      "leg": 1,
+      "mu": 0.022982,
+      "strength": 0.172116,
+      "speed": 0.756246,
+      "offset": -0.02461,
+      "length": 0.245132,
+      "phase": 3,
+      "push": -14.283085,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X092",
+    "subtype": "location",
+    "config": {
+      "seed": 1300092,
+      "leg": 0,
+      "mu": 0.051837,
+      "strength": 0.538837,
+      "speed": 0.780535,
+      "offset": 0.06887,
+      "length": 0.37284,
+      "phase": -1,
+      "push": 17.846722,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X093",
+    "subtype": "location",
+    "config": {
+      "seed": 1300093,
+      "leg": 1,
+      "mu": 0.042633,
+      "strength": 0.522539,
+      "speed": 0.720211,
+      "offset": 0.079468,
+      "length": 0.391227,
+      "phase": 1,
+      "push": 9.10133,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X094",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300094,
+      "leg": 2,
+      "mu": 0.119998,
+      "strength": 0.479561,
+      "speed": 0.775156,
+      "offset": 0.013824,
+      "length": 0.252626,
+      "phase": -4,
+      "push": 11.547403,
+      "drift": 0.0,
+      "goal": null
+    }
+  },
+  {
+    "split": "ood",
+    "family": "X095",
+    "subtype": "rear",
+    "config": {
+      "seed": 1300095,
+      "leg": 3,
+      "mu": 0.096178,
+      "strength": 0.654073,
+      "speed": 0.720995,
+      "offset": -0.036771,
+      "length": 0.37399,
+      "phase": 3,
+      "push": 8.23218,
+      "drift": 0.0,
+      "goal": null
+    }
+  }
+]
