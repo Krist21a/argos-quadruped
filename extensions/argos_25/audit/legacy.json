@@ -1,0 +1,49 @@
+{
+  "files": 1032,
+  "history": 1144,
+  "legacy_hit_fall": {
+    "legacy": [
+      30,
+      1
+    ],
+    "proposed": [
+      42,
+      2
+    ],
+    "local_hazard": [
+      43,
+      1
+    ],
+    "keep": [
+      16,
+      0
+    ]
+  },
+  "M1": {
+    "Observe": 39,
+    "Masked": 39,
+    "eligible": 71
+  },
+  "changed": [
+    "test_2_3",
+    "test_6_5"
+  ],
+  "different_choices": 23,
+  "dense_n": 12,
+  "dense_positive": 10,
+  "ppo_steps": 140592,
+  "ppo_fits": 14,
+  "Q06": {
+    "Q06_t230": "1",
+    "Q06_t229": "0",
+    "Q06_t231": "1",
+    "Q06_t232": "1",
+    "Q06_t235": "1"
+  },
+  "navigation_prior_rows": 24,
+  "contact": {
+    "total_point_m": 54.35835843470921,
+    "total_center_m": 54.0795271185852,
+    "total_proxy_m": 58.05255753886355
+  }
+}

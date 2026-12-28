@@ -1,0 +1,74 @@
+{
+  "touch_17": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 41.77740220000851,
+    "original": "7d670fa34809fdb37948251abe44ae66d4d6256468902ccbd40ed6724c7a6d0a",
+    "repeated": "7d670fa34809fdb37948251abe44ae66d4d6256468902ccbd40ed6724c7a6d0a"
+  },
+  "full_17": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 22.759425600001123,
+    "original": "7b100c87423811761d318c56a58b7e85a5e5307340e3adde2159688448e8d8a3",
+    "repeated": "7b100c87423811761d318c56a58b7e85a5e5307340e3adde2159688448e8d8a3"
+  },
+  "residual_17": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 26.27550499996869,
+    "original": "191da890a34a6b6cc5a23897839c5919dcb0d5c9a6ef5c472f539a53df19ce38",
+    "repeated": "191da890a34a6b6cc5a23897839c5919dcb0d5c9a6ef5c472f539a53df19ce38"
+  },
+  "risk_17": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 24.592288400031975,
+    "original": "81c23222ce5becfedc3763360673bf46e36469e47f6f77d673c89a2ac28643ec",
+    "repeated": "81c23222ce5becfedc3763360673bf46e36469e47f6f77d673c89a2ac28643ec"
+  },
+  "touch_43": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 29.476087399976677,
+    "original": "3552d85fc8615683007164fbf37ef0c24a8106b66352584f7b491ecdf4e3395a",
+    "repeated": "3552d85fc8615683007164fbf37ef0c24a8106b66352584f7b491ecdf4e3395a"
+  },
+  "full_43": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 19.69971099999384,
+    "original": "83a5db7d3d4259c0eb03aec48ca53397d4a1a48fce54416f528c17cea8394638",
+    "repeated": "83a5db7d3d4259c0eb03aec48ca53397d4a1a48fce54416f528c17cea8394638"
+  },
+  "residual_43": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 15.559257799992338,
+    "original": "50c90c6b3818d71f5d961cc499693879f86022aa92e43f97060fca86920e9d20",
+    "repeated": "50c90c6b3818d71f5d961cc499693879f86022aa92e43f97060fca86920e9d20"
+  },
+  "risk_43": {
+    "batches": 8,
+    "steps": 8192,
+    "maxdiff": 0.0,
+    "curve_equal": true,
+    "seconds": 16.12269799996284,
+    "original": "8c559a17e1ac3475d83c0c47dd04a5fe08ee4af52f3ba6cb53f1ce2e7b59cdd2",
+    "repeated": "8c559a17e1ac3475d83c0c47dd04a5fe08ee4af52f3ba6cb53f1ce2e7b59cdd2"
+  }
+}

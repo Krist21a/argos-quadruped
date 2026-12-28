@@ -30,10 +30,10 @@ def scan():
     out=[]
     for name,p in sorted(paths()):
         if p.stat().st_size>50*1024**2:raise ValueError(name)
-        if p.suffix not in ('','.py','.md','.csv','.txt','.xml','.json','.svg','.jpg','.png','.mp4','.npz','.cpp','.obj','.stl','.html','.js','.css','.cff','.yml'):
+        if p.suffix not in ('','.py','.md','.csv','.txt','.xml','.json','.svg','.jpg','.png','.mp4','.npz','.cpp','.c','.scad','.obj','.stl','.html','.js','.css','.cff','.yml'):
             raise ValueError(name)
         b=p.read_bytes()
-        if p.suffix in ('.json','.csv','.md','.py','.cpp','.html','.js','.css','.txt','.xml','.cff','.yml'):
+        if p.suffix in ('.json','.csv','.md','.py','.cpp','.c','.scad','.html','.js','.css','.txt','.xml','.cff','.yml'):
             s=b.decode('utf-8-sig')
             if re.search(r'(?i)(?:[a-z]:[\\/](?:users|工程仿真|仿真环境)|/home/[\w.-]+/|/Users/[\w.-]+/|gh[pousr]_[\w]{28,}|github_pat_[\w]{30,}|-----BEGIN (?:RSA |EC )?PRIVATE KEY|AKIA[A-Z0-9]{16}|\bsk-[\w-]{32,})',s):
                 raise ValueError('Inspect sensitive string in '+name)

@@ -1,0 +1,13 @@
+﻿split,method,ok,n,win_vs_C,loss_vs_C,clean
+M2,FrozenA,35,56,0,7,8
+M2,FrozenB,45,56,3,0,8
+M2,FrozenC,42,56,0,0,8
+M2,Cwait,42,56,3,3,8
+M2,B,47,56,5,0,8
+M2,A,38,56,2,6,8
+M3,FrozenA,8,36,0,3,6
+M3,FrozenB,17,36,6,0,6
+M3,FrozenC,11,36,0,0,6
+M3,Cwait,16,36,5,0,6
+M3,B,18,36,7,0,6
+M3,A,11,36,2,2,6

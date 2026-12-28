@@ -1,0 +1,69 @@
+﻿日期,调用,类型,检索或原文定位,文档上限,token上限,可解析链接,访问错误,快照
+2026-12-28,101,system2_search_query,"""Soft Paw Sensor"" quadruped foot sensor shear force arxiv",8,4800,8,0,raw/q101.json
+2026-12-28,102,system2_search_query,"""Quadrupedal locomotion on uneven terrain with sensorized feet"" contact sensor foot stiffness",8,4800,8,0,raw/q101.json
+2026-12-28,103,system2_search_query,"""Walking on TacTip Toes"" force size quadruped foot tactile design",8,4800,8,0,raw/q101.json
+2026-12-28,104,system2_search_query,"""SlipSense"" sensorized foot quadruped weight design range force",8,4800,8,0,raw/q101.json
+2026-12-28,105,open,"[{""ref_id"": ""https://arxiv.org/abs/2008.05240""}, {""ref_id"": ""https://arxiv.org/abs/2510.21369""}, {""ref_id"": ""https://arxiv.org/abs/2602.03367""}, {""ref_id"": ""https://arxiv.org/abs/2606.07193""}]",,7000,4,0,raw/q105.json
+2026-12-28,106,open,"[{""ref_id"": ""https://arxiv.org/abs/2608.07328""}, {""ref_id"": ""https://arxiv.org/abs/2611.23589""}, {""ref_id"": ""https://arxiv.org/abs/1511.05958""}, {""ref_id"": ""https://arxiv.org/abs/2606.24350""}]",,7000,4,0,raw/q105.json
+2026-12-28,107,find,"[{""ref_id"": ""https://arxiv.org/pdf/2606.24350"", ""pattern"": ""mm""}]",,4100,1,0,raw/q105.json
+2026-12-28,108,find,"[{""ref_id"": ""https://arxiv.org/pdf/2008.05240"", ""pattern"": ""mm""}]",,4100,1,0,raw/q105.json
+2026-12-28,109,find,"[{""ref_id"": ""https://www.research-collection.ethz.ch/server/api/core/bitstreams/ac222992-227d-4b01-88b9-dd40c285821f/content"", ""pattern"": ""sensor""}]",,4100,1,0,raw/q109.json
+2026-12-28,110,find,"[{""ref_id"": ""https://www.sciencedirect.com/science/article/pii/S0957415825001163"", ""pattern"": ""prototype""}]",,4100,0,1,raw/q109.json
+2026-12-28,111,system2_search_query,"""Pedipulate"" legged quadrupeds model whole body control locomotion pedipulation",8,4800,8,0,raw/q109.json
+2026-12-28,112,system2_search_query,"quadruped ""terrain manipulation"" quadruped manipulation environment terrain locomotion movable footholds stepping stones 2026",8,4800,8,0,raw/q109.json
+2026-12-28,113,system2_search_query,"quadruped active terrain probing movable surfaces dynamic terrain sensorized tactile feet ""fault"" interface leg actuator diagnosis",8,4800,8,0,raw/q113.json
+2026-12-28,114,system2_search_query,"legged robots ""moving"" ""slip"" dynamic terrain quadruped state estimation platform contact relative foot motion",8,4800,8,0,raw/q113.json
+2026-12-28,115,system2_search_query,"quadruped foot sensor ""shear"" tactile magnetic sensorized feet foot force detection shear strain 2026",8,4800,8,0,raw/q113.json
+2026-12-28,116,system2_search_query,"""GelSight"" tactile shear contact slip force estimate marker sensor original paper",8,4800,8,0,raw/q113.json
+2026-12-28,117,system2_search_query,site:arxiv.org quadruped actuator degradation friction contaminated foot surface fault identification 2026,8,4800,6,0,raw/q117.json
+2026-12-28,118,system2_search_query,site:arxiv.org feet quadruped proprioceptive tactile probing surface contact memory moving terrain 2026,8,4800,8,0,raw/q117.json
+2026-12-28,119,system2_search_query,"site:arxiv.org ""contact-implicit"" MPC quadruped dynamic terrain contact planning uncertain 2026",8,4800,8,0,raw/q117.json
+2026-12-28,120,system2_search_query,site:arxiv.org thermal-aware locomotion quadruped actuator temperature robot health motor torque limit risk,8,4800,8,0,raw/q117.json
+2026-12-28,121,system2_search_query,"site:arxiv.org quadruped ""tail"" inertial appendage reaction wheels disturbance locomotion 2026",8,4800,7,0,raw/q121.json
+2026-12-28,122,system2_search_query,"site:arxiv.org quadruped legged robot ""co-design"" morphology foot stiffness reinforcement learning",8,4800,8,0,raw/q121.json
+2026-12-28,123,system2_search_query,"site:arxiv.org legged robot ""traversability"" ""risk-aware"" friction mapping navigation tactile 2026",8,4800,8,0,raw/q121.json
+2026-12-28,124,system2_search_query,site:arxiv.org legged state estimation lidar inertial leg kinematic slip SLAM moving terrain,8,4800,8,0,raw/q121.json
+2026-12-28,125,system2_search_query,"site:arxiv.org quadruped ""deformable terrain"" soft locomotion terrain stiffness estimation STANCE",8,4800,8,0,raw/q125.json
+2026-12-28,126,system2_search_query,site:arxiv.org quadruped locomotion moving terrain moving platforms dynamic contacts estimation support uncertainty,8,4800,8,0,raw/q125.json
+2026-12-28,127,literature_search_query,"""moving platforms"" ""slip"" quadruped moving ground motion estimation foothold displacement",8,4800,8,0,raw/q125.json
+2026-12-28,128,literature_search_query,"""tactile"" ""foot"" ""quadruped"" ""fault detection"" friction foot wear slip identification sensor failure",8,4800,8,0,raw/q125.json
+2026-12-28,129,literature_search_query,"""quadruped"" ""terrain probing"" active identification manipulation legged robot ""compliance""",8,4800,8,0,raw/q129.json
+2026-12-28,130,literature_search_query,"""quadruped"" ""foot"" ""friction"" ""damage"" joint fault proprioception diagnose environment",8,4800,8,0,raw/q129.json
+2026-12-28,131,literature_search_query,"""foot"" quadruped ""shear"" magnetic tri-axial tactile sensor ground reaction forces",8,4800,8,0,raw/q129.json
+2026-12-28,132,literature_search_query,"""quadruped"" ""movable"" terrain manipulation object stabilization balance environment moving obstacles locomotion contact memory",8,4800,8,0,raw/q129.json
+2026-12-28,133,literature_search_query,"""legged"" active fault localization faulty foot friction sensor drift actuator anomaly diagnosis rolling slip",8,4800,8,0,raw/q133.json
+2026-12-28,134,literature_search_query,"""quadruped"" locomotion ""terrain memory"" slip foothold foot contamination degradation sensing",8,4800,8,0,raw/q133.json
+2026-12-28,135,open,"[{""ref_id"": ""https://arxiv.org/abs/2509.09283""}, {""ref_id"": ""https://arxiv.org/abs/2612.17733""}, {""ref_id"": ""https://arxiv.org/abs/2610.37203""}, {""ref_id"": ""https://arxiv.org/abs/2604.03397""}]",,6200,4,0,raw/q133.json
+2026-12-28,136,open,"[{""ref_id"": ""https://arxiv.org/abs/2103.14359""}, {""ref_id"": ""https://arxiv.org/abs/2612.04860""}, {""ref_id"": ""https://arxiv.org/abs/2210.03442""}, {""ref_id"": ""https://arxiv.org/abs/2011.06227""}]",,6200,4,0,raw/q133.json
+2026-12-28,137,open,"[{""ref_id"": ""https://arxiv.org/abs/2402.10837""}, {""ref_id"": ""https://arxiv.org/abs/2612.00607""}, {""ref_id"": ""https://arxiv.org/abs/2607.11855""}, {""ref_id"": ""https://arxiv.org/abs/2209.09508""}]",,6200,4,0,raw/q137.json
+2026-12-28,138,open,"[{""ref_id"": ""https://arxiv.org/abs/2611.22231""}, {""ref_id"": ""https://arxiv.org/abs/2603.01631""}, {""ref_id"": ""https://arxiv.org/abs/2605.27046""}, {""ref_id"": ""https://arxiv.org/abs/1904.12306""}]",,6200,4,0,raw/q137.json
+2026-12-28,139,open,"[{""ref_id"": ""https://arxiv.org/abs/2107.04034""}, {""ref_id"": ""https://arxiv.org/abs/2502.05817""}, {""ref_id"": ""https://arxiv.org/abs/2603.09585""}, {""ref_id"": ""https://arxiv.org/abs/2611.27939""}]",,7000,4,0,raw/q137.json
+2026-12-28,140,open,"[{""ref_id"": ""https://github.com/HugoMorenoJ/Soft-Spherical-Force-and-Contact-Sensor-for-legged-robots""}, {""ref_id"": ""https://www.sciencedirect.com/science/article/pii/S0957415825001163""}, {""ref_id"": ""https://publications.ri.cmu.edu/measurement-of-shear-and-slip-with-a-gelsight-tactile-sensor""}, {""ref_id"": ""https://ieeexplore.ieee.org/abstract/document/11385309""}]",,7000,2,2,raw/q137.json
+2026-12-28,141,open,"[{""ref_id"": ""https://arxiv.org/pdf/2606.24350"", ""lineno"": 190}]",,4900,1,0,raw/q141.json
+2026-12-28,142,find,"[{""ref_id"": ""https://arxiv.org/html/2603.01631v1"", ""pattern"": ""thermal model""}]",,3000,1,0,raw/q141.json
+2026-12-28,143,system2_search_query,"site:github.com ""Pedipulate"" locomotion quadruped official code",8,4800,8,0,raw/q141.json
+2026-12-28,144,system2_search_query,site:github.com quadruped tactile soft paw robot force sensor feet TacTip foot code slip,8,4800,8,0,raw/q141.json
+2026-12-28,145,system2_search_query,site:github.com quadruped LiDAR SLAM leg odometry VILENS LIO-SAM FAST-LIO code,8,4800,8,0,raw/q145.json
+2026-12-28,146,system2_search_query,site:github.com quadruped contact implicit MPC quadrupedal Julia contact-implicit,8,4800,8,0,raw/q145.json
+2026-12-28,147,system2_search_query,site:unitree.com aliengo foot force sensors weight legged robot official parameters,8,4800,8,0,raw/q145.json
+2026-12-28,148,system2_search_query,site:mujoco.readthedocs.io mj_jac mj_contactForce contact frame velocity cvel mj_objectVelocity,8,4800,8,0,raw/q145.json
+2026-12-28,149,system2_search_query,四足机器人 足底触觉传感器 打滑识别 地形感知 足垫 故障诊断 剪切力 2026,8,4800,8,0,raw/q149.json
+2026-12-28,150,system2_search_query,"""quadruped"" locomotion slipping moving ground slip velocity estimation moving surface angular velocities rolling contact foot surface state estimation 2026",8,4800,8,0,raw/q149.json
+2026-12-28,151,open,"[{""ref_id"": ""https://www.unitree.com/cn/mobile/aliengo/""}, {""ref_id"": ""https://mosensetech.com/mosensefoot/""}, {""ref_id"": ""https://www.mdpi.com/1424-8220/24/22/7290""}]",,7000,3,0,raw/q149.json
+2026-12-28,152,open,"[{""ref_id"": ""https://github.com/Tebazil12/TacFoot""}, {""ref_id"": ""https://github.com/TixiaoShan/LIO-SAM""}, {""ref_id"": ""https://github.com/dojo-sim/ContactImplicitMPC.jl""}, {""ref_id"": ""https://github.com/hku-mars/FAST_LIO""}]",,7000,4,0,raw/q149.json
+2026-12-28,153,open,"[{""ref_id"": ""https://arxiv.org/abs/2107.07243""}, {""ref_id"": ""https://arxiv.org/abs/2610.37806""}, {""ref_id"": ""https://arxiv.org/abs/2312.08961""}, {""ref_id"": ""https://arxiv.org/abs/2303.04781""}]",,7000,4,0,raw/q153.json
+2026-12-28,154,find,"[{""ref_id"": ""https://mujoco.readthedocs.io/en/3.3.7/APIreference/APIfunctions.html"", ""pattern"": ""mj_contactForce""}, {""ref_id"": ""https://mujoco.readthedocs.io/en/3.3.7/APIreference/APIfunctions.html"", ""pattern"": ""mj_jac""}]",,3500,2,0,raw/q153.json
+2026-12-28,155,system2_search_query,"""fault"" ""tactile"" ""quadruped"" terrain actuator failure ""probing"" ""foot"" slip moving adaptive memory diagnosis foot wear legged locomotion 2026",8,4800,8,0,raw/q153.json
+2026-12-28,156,system2_search_query,"""foot"" ""foot wear"" ""quadruped"" robot foot friction contaminated foot contact adaptation loss damage foot pad actuator fault",8,4800,8,0,raw/q153.json
+2026-12-28,157,system2_search_query,"site:arxiv.org ""foot"" ""moving platforms"" quadruped state estimation slip velocity dynamic rigid surface orientation actuator fault sensing terrain patches",8,4800,2,0,raw/q157.json
+2026-12-28,158,system2_search_query,"site:arxiv.org quadruped ""terrain"" collapse probing safe locomotion load bearing ""friction"" ""actuator""",8,4800,5,0,raw/q157.json
+2026-12-28,159,system2_search_query,"site:arxiv.org ""tactile"" ""quadruped"" ""slip"" ""sensor"" after:2026-10-01",8,4800,1,0,raw/q157.json
+2026-12-28,160,system2_search_query,"""quadruped"" ""fault localization"" ""slippage"" sensor drift contact foot fault diagnosis quadruped under terrain uncertainty 2026",8,4800,7,0,raw/q157.json
+2026-12-28,161,system2_search_query,"""moving ground"" ""fault"" ""tactile foot"" terrain ""quadruped"" memory probing",8,4800,1,0,raw/q161.json
+2026-12-28,162,system2_search_query,"""tribology"" ""wear"" ""quadruped robot"" rubber sole coefficient force foot ground physical slip leg robot pad wear",8,4800,7,0,raw/q161.json
+2026-12-28,163,open,"[{""ref_id"": ""https://arxiv.org/abs/2209.15337""}, {""ref_id"": ""https://arxiv.org/abs/2609.19452""}, {""ref_id"": ""https://arxiv.org/abs/2411.17134""}, {""ref_id"": ""https://arxiv.org/abs/2303.01614""}]",,6200,4,0,raw/q161.json
+2026-12-28,164,open,"[{""ref_id"": ""https://arxiv.org/abs/2104.04238""}, {""ref_id"": ""https://arxiv.org/abs/2001.10249""}, {""ref_id"": ""https://arxiv.org/abs/2604.02563""}, {""ref_id"": ""https://arxiv.org/abs/2612.38079""}]",,6200,4,0,raw/q161.json
+2026-12-28,165,open,"[{""ref_id"": ""https://www.sciencedirect.com/science/article/pii/S0094114X17304706""}, {""ref_id"": ""https://patents.google.com/patent/US20260349434A1/en""}, {""ref_id"": ""https://www.ri.cmu.edu/app/uploads/2021/11/SENSOR2020_MASS_Sensor_1.pdf""}]",,7000,1,2,raw/q165.json
+2026-12-28,166,open,"[{""ref_id"": ""https://arxiv.org/abs/2609.31048""}, {""ref_id"": ""https://arxiv.org/abs/2311.01405""}, {""ref_id"": ""https://arxiv.org/abs/2606.19590""}, {""ref_id"": ""https://arxiv.org/abs/2502.16843""}]",,7000,4,0,raw/q165.json
+2026-12-28,167,open,"[{""ref_id"": ""https://arxiv.org/abs/2609.25687""}, {""ref_id"": ""https://arxiv.org/abs/2606.25965""}, {""ref_id"": ""https://arxiv.org/abs/2610.29149""}, {""ref_id"": ""https://arxiv.org/abs/2612.14899""}]",,7000,4,0,raw/q165.json
+2026-12-28,168,open,"[{""ref_id"": ""https://arxiv.org/abs/2602.13078""}, {""ref_id"": ""https://arxiv.org/abs/2312.17606""}, {""ref_id"": ""https://arxiv.org/abs/2611.02462""}, {""ref_id"": ""https://arxiv.org/abs/2612.12156""}]",,7000,4,0,raw/q165.json
