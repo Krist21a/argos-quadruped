@@ -1,0 +1,20 @@
+level,study,units,scope,records
+E0,history,1032 legacy hashes and 1144 study entries,read-only legacy,audit/legacy.json
+E0,simulation transfer,54 engine runs,6 configurations,audit/engines.csv
+E1,mechanical ablation,56 and 36 common cases,exclude one-sided defects,data/same_hardware.csv
+E2,kinematics,12 replay episodes plus dynamic contact checks,held-out proxy validation,perception/foot.csv
+E3,material exchange,18 pairs x3 probes x4 actions,two owners and same seeds,data/equal.csv
+E3,adversarial,84 pairs 60 equal,exploratory,data/seek1.csv
+E3,delay witness,296 continuations,alternative horizons and integration,data/delay.csv
+E3,transfer,24 pairs x2 owners x3 times x4 actions,exploratory held-out,data/transfer.csv
+E4,M2,64 mothers x20 slots,primary,data/M2_episodes.csv
+E5,flexible support,12 terrain trajectories,sampled rigid-cell proxies,audit/kinematics.csv
+E6,action selection,25 methods per split,primary plus secondary,data/opportunity.csv
+E7,free obstacle,12 x5,exploratory,data/manipulation.csv
+E8,closed-loop control,64 x4,secondary,data/policy.csv
+E8,PPO,8 x8192 and replay plus 64 x8 test,secondary,data/retrain/repeat.json
+E8,stress tests,12 x12,post hoc,data/sensitivity.csv
+E9,electrothermal,72 incl 8 long,independent original feet,health/episodes.csv
+E10,navigation,18 plus 36,exploratory,data/missions.csv
+E11,mechanisms,108 plus 24 and 5 momentum checks,isolated modified robot,tail/summary.csv
+E12,M3,48 mothers x20 slots,distribution shift,data/M3_episodes.csv

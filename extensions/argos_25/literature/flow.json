@@ -1,0 +1,28 @@
+{
+  "calls": {
+    "system2_search_query": 36,
+    "open": 18,
+    "find": 6,
+    "literature_search_query": 8
+  },
+  "links": 393,
+  "groups": 247,
+  "status": {
+    "I 学术证据": 58,
+    "D 重复索引或版本": 146,
+    "X 非直接机制或非必要对照": 96,
+    "X 二次来源或外围实现": 44,
+    "X 片段或转述未追原文": 40,
+    "S 实现": 5,
+    "S 厂商": 2,
+    "S 文档": 1,
+    "S 专利线索": 1
+  },
+  "errors": 5,
+  "empty": [
+    110
+  ],
+  "papers": 58,
+  "rechecked": 18,
+  "new": 40
+}

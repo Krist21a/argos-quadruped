@@ -1,5 +1,7 @@
 # ARGOS
 
+[ARGOS 2.5 · Tactile feet and recovery experiments](extensions/argos_25/README.md)
+
 **Is a better diagnosis worth the delay?**
 
 [Interactive study](https://krist21a.github.io/argos.html) · [中文](README.zh-CN.md) · [Decision table](evidence/decisions.csv) · [Experiment notes](EXPERIMENTS.md) · [Paired outcomes](evidence/contrasts.txt) · [Sources](THIRD_PARTY_NOTICES.md)

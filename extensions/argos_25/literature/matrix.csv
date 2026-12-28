@@ -1,0 +1,59 @@
+﻿来源,技术线,核心证据,ARGOS 2.5 需要检验的差别,旧版记录,核对范围,题名,原文,关联记录
+1051,智能足,光学 TacTip 标记与窄梁边缘行走,以同形刚足和无触觉柔足切开机械与感知,,Q108 尺寸,Walking on TacTip toes: A tactile sensing foot for walking robots,https://arxiv.org/abs/2008.05240,1031 1032 1034 1036 1037 1051 1081 1282 1284 1285 1287 1288 1316 1318 1345 1346
+1021,智能足,ANYmal 被动摆足、力矩传感和斜面接触反馈,小型球簇贴地面积和适应倾斜能力须单独验证,,Q109 结构与量程,Quadrupedal Locomotion on Uneven Terrain With Sensorized Feet,https://ieeexplore.ieee.org/abstract/document/8968320,1021 1022 1023 1025 1026 1027 1028 1091
+1064,智能足,SlipSense 压阻阵列和 IMU 学习三维力并检出异常,区分接触体运动、滚动与相对滑动,341,Q107、141 力与检出,SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots,https://arxiv.org/abs/2606.24350,1041 1042 1043 1044 1045 1046 1047 1064 1071 1411 1501
+1011,智能足,软球形导电膜测接触位置和力,四接触域的压力中心不等于连续成像,,原始页索引片段,Soft paw sensor for tactile and force sensing in legged robots,https://www.sciencedirect.com/science/article/pii/S0957415825001163,1011 1012 1013 1014 1015 1017 1493 1495
+1153,智能足,磁弹性三轴力测量与接触打滑检测,与应变桥假设做方向性噪声和漂移对照,,原始页索引片段,Contact and Slippage Detection for Legged Robot with Magnetoelastic Force Sensing,https://ieeexplore.ieee.org/abstract/document/11385309,1153
+1162,智能足,GelSight 触觉表面标记用于剪切及滑移测量,局部剪切的增长并不能唯一识别界面滑移,,原文页面摘要或元数据,Measurement of Shear and Slip with a GelSight Tactile Sensor - Robotics Institute Carnegie Mellon University,https://publications.ri.cmu.edu/measurement-of-shear-and-slip-with-a-gelsight-tactile-sensor,1162 1165 1166 1168 1402
+1361,智能足,单腿仅凭视觉触觉在倾斜平台上稳定,推广到多腿、可移动支撑和执行器衰减,,原文页面摘要或元数据,A Tactile Sensing Foot for Single Robot Leg Stabilization,https://arxiv.org/abs/2103.14359,1312 1361
+1681,智能足,带传感软四足的仿真迁移步态,刚性连杆加局部柔顺和整机软体应区分,,原文页面摘要或元数据,SENSE-STEP: Learning Sim-to-Real Locomotion for a Sensory-Enabled Soft Quadruped Robot,https://arxiv.org/abs/2602.13078,1181 1681
+1053,移动地形,LAS-MP 以本体估计六自由度运动平台与机器人状态,验证未知局部支撑体以及移动与滑动共存,,原文页面摘要或元数据,Learning-based Adaptive Control of Quadruped Robots for Active Stabilization on Moving Platforms,https://arxiv.org/abs/2602.03367,1053
+1513,移动地形,动态地面不变 EKF 与扰动观测器，考虑不稳定接触,评价支撑刚体材料点速度与世界系速度误差,,原文页面摘要或元数据,State Estimation for Quadruped Robots on Non-Stationary Terrain via Invariant Extended Kalman Filter and Disturbance Observer,https://www.mdpi.com/1424-8220/24/22/7290,1505 1508 1513
+1052,移动地形,地面承载试探结合 MPC 调整落足,同动作屏蔽新增证据，分开压实和信息收益,464,原文页面摘要或元数据,Load-bearing Assessment for Safe Locomotion of Quadruped Robots on Collapsing Terrain,https://arxiv.org/abs/2510.21369,1052
+1374,移动地形,数字孪生用于实时预测地形塌陷,用有限行程可压缩支撑作代理时不宣称真实断裂,,原文页面摘要或元数据,Real-time Digital Double Framework to Predict Collapsible Terrains for Legged Robots,https://arxiv.org/abs/2209.09508,1293 1374
+1384,移动地形,STANCE 估计软地面并纳入全身控制,固定地面刚度，独立改变鞋底柔顺,,原文页面摘要或元数据,STANCE: Locomotion Adaptation over Soft Terrain,https://arxiv.org/abs/1904.12306,1262 1384
+1643,移动地形,动态颗粒接触辨识需计入冲击速度和腿柔度,按冲击和稳态分层测量，不混合拟合,,原文页面摘要或元数据,From Impact to Insight: Dynamics-Aware Proprioceptive Terrain Sensing on Granular Media,https://arxiv.org/abs/2604.02563,1255 1643
+1664,移动地形,平滑刚体接触梯度与冲击样本拒绝用于摩擦辨识,用早期低激励样本定义拒识区,463,原文页面摘要或元数据,Online Friction Coefficient Identification for Legged Robots on Slippery Terrain Using Smoothed Contact Gradients,https://arxiv.org/abs/2502.16843,1173 1664
+1641,状态估计,不变 EKF 融合速度观测和腿运动学应对滑地,打乱相机速度时间戳并核对滑移漂移,,原文页面摘要或元数据,Legged Robot State Estimation in Slippery Environments Using Invariant Extended Kalman Filter with Velocity Update,https://arxiv.org/abs/2104.04238,1241 1641
+1391,故障归属,RMA 用短历史适应不同环境与负载,先与无需触觉的历史适应对照,61,原文页面摘要或元数据,RMA: Rapid Motor Adaptation for Legged Robots,https://arxiv.org/abs/2107.04034,1306 1391 1568
+1392,故障归属,DreamFLEX 显式估计关节故障向量并调制运动,足底异常随腿而动时是否误诊为执行器,461,原文页面摘要或元数据,DreamFLEX: Learning Fault-Aware Quadrupedal Locomotion Controller for Anomaly Situation in Rough Terrains,https://arxiv.org/abs/2502.05817,1392
+1351,故障归属,RENet 双估计器处理视觉崩溃,观测通道异常与真实受力变化要独立注入,,原文页面摘要或元数据,RENet: Fault-Tolerant Motion Control for Quadruped Robots via Redundant Estimator Networks under Visual Collapse,https://arxiv.org/abs/2509.09283,1301 1351
+1354,故障归属,本体信号离线学习识别单肢故障,同腿换地后再比地面故障与足垫故障,,原文页面摘要或元数据,Learning-Based Fault Detection for Legged Robots in Remote Dynamic Environments,https://arxiv.org/abs/2604.03397,1338 1354
+1682,故障归属,面向四足执行器退化的适应控制,跨关节、接触材料和触地相位留出,,原文页面摘要或元数据,Adaptive Control Strategy for Quadruped Robots in Actuator Degradation Scenarios,https://arxiv.org/abs/2312.17606,1172 1682
+1061,故障归属,学习步频与潜变量应对电机功率损失,保持切换延迟和步频两个自变量独立,484,原文页面摘要或元数据,Learning Fault-Tolerant Locomotion with Adaptive Gait Timing,https://arxiv.org/abs/2608.07328,1061 1171 1333
+1671,故障归属,连续执行器退化程度门控节律,比较只限扭与增益同步下降两种失配,784,原文页面摘要或元数据,SG-CPG: Severity-Gated Central Pattern Generators for Adaptive Quadruped Locomotion under Continuous Actuator Degradation,https://arxiv.org/abs/2609.25687,1671
+1672,故障归属,诊断信息选择容错专家,推断与故障真值门控须分别呈现,381,原文页面摘要或元数据,Mixture-of-Experts RL for Fault-Tolerant Legged Locomotion,https://arxiv.org/abs/2606.25965,1672
+1663,主动诊断,有限时域输出集合分离用于安全主动系统辨识,比较地面、鞋底和执行器三类可区分性,683,原文页面摘要或元数据,"Safe, Real-Time Active Model Discrimination and Fault Diagnosis for Nonlinear Systems via Differentiable Reachability",https://arxiv.org/abs/2606.19590,1663
+1662,主动诊断,主动擦地提高物性标签质量,检验试探后信息是否翻转动作选择,462,原文页面摘要或元数据,Learning to See Physical Properties with Active Sensing Motor Policies,https://arxiv.org/abs/2311.01405,1662
+1394,主动诊断,Go2/H1 电机、负载或足摩擦变化时用探测后果选择路线,把减小足摩擦与地面摩擦位置独立干预,451,原文页面摘要或元数据,What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage,https://arxiv.org/abs/2611.27939,1394
+1353,记忆与建图,空间索引的学习记忆用于移动机器人探索,对比世界、足部和物体坐标下的证据归属,,原文页面摘要或元数据,Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration,https://arxiv.org/abs/2610.37203,1305 1353
+1393,记忆与建图,利用本体估计地形、接触和状态并约束运动,跟踪动态支撑体，不能把其风险永久记入静态地图,473,原文页面摘要或元数据,Towards Terrain-Aware Safe Locomotion for Quadrupedal Robots Using Proprioceptive Sensing,https://arxiv.org/abs/2603.09585,1182 1393
+1532,记忆与建图,TACOS 用因子图残差监督视觉落足稳定性,分开未来标签与在线因果输入,,原文页面摘要或元数据,TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning,https://arxiv.org/abs/2610.37806,1272 1347 1532
+1531,记忆与建图,VILENS 融合视觉、惯性、激光与腿运动学,里程计与具有回环校正的 SLAM 分开计分,,原文页面摘要或元数据,"VILENS: Visual, Inertial, Lidar, and Leg Odometry for All-Terrain Legged Robots",https://arxiv.org/abs/2107.07243,1244 1251 1531
+1642,记忆与建图,腿式机器人激光配准、回环和因子图建图,报告漂移、覆盖、配准失败与闭环验证,,原文页面摘要或元数据,Online LiDAR-SLAM for Legged Robots with Robust Registration and Deep-Learned Loop Closure,https://arxiv.org/abs/2001.10249,1245 1642
+1633,记忆与建图,TRIP 在线构建地形和多风险通行图,几何外观相同但摩擦不同的对照,,原文页面摘要或元数据,TRIP: Terrain Traversability Mapping With Risk-Aware Prediction for Enhanced Online Quadrupedal Robot Navigation,https://arxiv.org/abs/2411.17134,1231 1633
+1634,记忆与建图,STEP 将可通行性不确定性纳入风险规划,对照高估风险后的绕行损失,,原文页面摘要或元数据,STEP: Stochastic Traversability Evaluation and Planning for Risk-Aware Off-road Navigation; Results from the DARPA Subterranean Challenge,https://arxiv.org/abs/2303.01614,1233 1634
+1371,足部操作,Pedipulate 直接以四足机器人的腿操作物体,比较接触实际造成的环境改变是否改善后续通过,,原文页面摘要或元数据,Pedipulate: Enabling Manipulation Skills using a Quadruped Robot's Leg,https://arxiv.org/abs/2402.10837,1111 1112 1113 1116 1117 1371
+1364,足部操作,六足自主挪动障碍后通行,四足减少一条支撑腿的稳定代价,,原文页面摘要或元数据,Autonomous Obstacle Legipulation with a Hexapod Robot,https://arxiv.org/abs/2011.06227,1328 1364
+1363,足部操作,分层 MPC 优化无抓持接触以控制物体,同预算比较推物、直接通行与绕行,,原文页面摘要或元数据,Contact Optimization for Non-Prehensile Loco-Manipulation via Hierarchical Model Predictive Control,https://arxiv.org/abs/2210.03442,1327 1363
+1373,足部操作,双足通过脚下动作改变可流动坡面,环境改造后留下的物理状态要可追踪,,原文页面摘要或元数据,Robust bipedal locomotion on flowable slopes via foot-driven terrain manipulation,https://arxiv.org/abs/2607.11855,1126 1373
+1372,足部操作,真实场景复杂地形全身移动操作,限定原腿，不把机械臂优势外推,,原文页面摘要或元数据,Perceptive whole-body loco-manipulation in the wild,https://arxiv.org/abs/2612.00607,1121 1372
+1362,足部操作,QLIMB 学习复杂地形移动操作与平衡,记录操控支撑力、附加机构和负载限制,,原文页面摘要或元数据,QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains,https://arxiv.org/abs/2612.04860,1321 1324 1362
+1533,接触控制,接触隐式 MPC 发现多接触模式,固定候选序列枚举不能改称接触隐式求解,,原文页面摘要或元数据,Contact-Implicit Model Predictive Control: Controlling Diverse Quadruped Motions Without Pre-Planned Contact Modes or Trajectories,https://arxiv.org/abs/2312.08961,1193 1278 1533
+1644,接触控制,全身 MPC 联合力、落点和运动优化,检查预测接触模式与实际触地一致性,,原文页面摘要或元数据,Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion,https://arxiv.org/abs/2612.38079,1581 1644
+1054,接触控制,Shield-Loco 用全物理搜索优化触点并过滤策略,叠加动态支撑和弱腿后按同预算验证,481,原文页面摘要或元数据,Shield-Loco: Shielding Locomotion Policies with Predictive Safety Filtering,https://arxiv.org/abs/2606.07193,1054
+1062,可恢复性,收缩恢复管和切换时刻提供条件性保证,报告有限动作库经验可行集,482,原文页面摘要或元数据,"Recoverability, Not Invariance: Certified Safety for Robots at the Limits of Performance",https://arxiv.org/abs/2611.23589,1062
+1661,可恢复性,Kintsugi-VLA 分叉恢复、非单调恢复岛与再采样,加密相位网格、扰动和隐藏原因交互,452,原文页面摘要或元数据,Kintsugi-VLA: Turning Failed Robot Rollouts into Recovery Data through Interventional Recoverability,https://arxiv.org/abs/2609.31048,1661
+1673,可恢复性,SAFTER 联合后备轨迹和终端可恢复性,后备运行的可行性受足垫与支撑状态影响,483,原文页面摘要或元数据,SAFTER: Safety-Aware Filtering Through Explicit Recoverability for Robust Reinforcement Learning under Distribution Shift,https://arxiv.org/abs/2610.29149,1673
+1674,世界模型,MT-RWM 以地形编码和触点局部校正改善动作预测,分开预测足垫形变、地面位移、相对滑移,472,原文页面摘要或元数据,MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies,https://arxiv.org/abs/2612.14899,1674
+1684,世界模型,用模型响应改变检索异常恢复措施,等预算比较历史检索与模型排序,791,原文页面摘要或元数据,Efficient Online Anomaly Recovery from Memory for Robotic Systems,https://arxiv.org/abs/2612.12156,1684
+1352,机体健康,BodyFutures 预测动作导致的退化与未来能力,检验为未来保留能力的代价，避免只报温升曲线,,原文页面摘要或元数据,BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation,https://arxiv.org/abs/2612.17733,1302 1352
+1381,机体健康,Go2 热网络与无温度观测的热感知步态,无实机热标定只作敏感性研究,,原文页面摘要或元数据,From Temperature-Limited to Battery-Limited Legged Locomotion,https://arxiv.org/abs/2611.22231,1201 1381
+1382,机体健康,热容、焦耳热、环境和邻接节点散热,分开全身耦合与单节点代理误差,,Q142 热方程,Learning Thermal-Aware Locomotion Policies for an Electrically-Actuated Quadruped Robot,https://arxiv.org/abs/2603.01631,1202 1382 1421
+1383,机体健康,两阶段热感知残差策略管理运动性能与温度,等能耗和等任务速度下比较,,原文页面摘要或元数据,Learning to Balance Motor Thermal Safety and Quadrupedal Locomotion Performance with Residual Policy,https://arxiv.org/abs/2605.27046,1203 1383
+1063,机构协同,比较附肢与惯性调姿的尺度和控制权,明确悬空角动量交换与支撑期外力矩,,原文页面摘要或元数据,"Comparative Design, Scaling, and Control of Appendages for Inertial Reorientation",https://arxiv.org/abs/1511.05958,1063 1213 1214 1216
+1134,机构协同,已有移动附肢缓解四足锁关节和传感故障,同惯量锁死和主动驱动要分开,,原始页索引片段,Fault accommodation in compliant quadruped robot through a moving appendage mechanism - ScienceDirect,https://www.sciencedirect.com/science/article/pii/S0094114X17304706,1134 1137
+1534,机构协同,本体步态规划联合两自由度惯性尾跨障,同质量无动作对照、饱和及反向复位,,原文页面摘要或元数据,Proprioception and Tail Control Enable Extreme Terrain Traversal by Quadruped Robots,https://arxiv.org/abs/2303.04781,1211 1261 1534
+1631,机构协同,可伸缩三自由度尾巴用于坠落调姿,验证着地尾部干涉，不类推实机安全,,原文页面摘要或元数据,Towards Safe Landing of Falling Quadruped Robots Using a 3-DoF Morphable Inertial Tail,https://arxiv.org/abs/2209.15337,1212 1631
+1632,机构协同,GLAMDRING 同时搜索形态与节律策略,报告每种形态的训练预算,,原文页面摘要或元数据,GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs,https://arxiv.org/abs/2609.19452,1222 1632
+1683,机构协同,四足形态与控制联合设计,固定原机，限于可拆足垫和独立附件的灵敏度,,原文页面摘要或元数据,Learning Purposeful Co-designs of Bio-inspired Quadrupedal Robots,https://arxiv.org/abs/2611.02462,1221 1683

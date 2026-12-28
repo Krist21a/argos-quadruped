@@ -1,0 +1,62 @@
+{
+  "M2": {
+    "n": 64,
+    "eligible": 59,
+    "full": 44,
+    "mask": 44,
+    "changed": 11,
+    "win": 1,
+    "loss": 1,
+    "raw_branches": 1280,
+    "dynamic": 480,
+    "literal_delta": 0,
+    "delta": 0.0,
+    "lo": -0.046875,
+    "hi": 0.046875,
+    "p": 1.0,
+    "blocks": 8,
+    "block_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.125,
+      0.125,
+      0.0
+    ],
+    "max_forecast_error": 8.104628079763643e-15,
+    "max_derived_error": 3.8671875017826096e-05,
+    "decision_rows_verified": 128,
+    "all_branches_verified": 1280
+  },
+  "M3": {
+    "n": 48,
+    "eligible": 48,
+    "full": 18,
+    "mask": 17,
+    "changed": 16,
+    "win": 1,
+    "loss": 0,
+    "raw_branches": 960,
+    "dynamic": 596,
+    "literal_delta": 0,
+    "delta": 0.020833333333333332,
+    "lo": 0.0,
+    "hi": 0.0625,
+    "p": 1.0,
+    "blocks": 6,
+    "block_delta": [
+      0.0,
+      0.0,
+      0.125,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_forecast_error": 6.217248937900877e-15,
+    "max_derived_error": 4.804687500836735e-05,
+    "decision_rows_verified": 96,
+    "all_branches_verified": 960
+  }
+}

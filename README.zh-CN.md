@@ -1,5 +1,7 @@
 # 四足恢复与世界模型
 
+[ARGOS 2.5 · 触觉足垫、恢复实验与复核方法](extensions/argos_25/README.md)
+
 **更准的诊断值得这段等待吗？**
 
 [交互实验](https://krist21a.github.io/argos.html?lang=zh) · [English](README.md) · [逐例决策](evidence/decisions.csv) · [实验细节](EXPERIMENTS.md) · [配对结果](evidence/contrasts.txt) · [资产来源](THIRD_PARTY_NOTICES.md)

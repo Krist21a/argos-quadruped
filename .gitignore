@@ -8,3 +8,22 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Locally supplied robot inputs and regenerated experiments
+/data/
+/extensions/argos_25/data/branches/
+/extensions/argos_25/data/control/
+/extensions/argos_25/data/transfer/
+/extensions/argos_25/data/nav/
+/extensions/argos_25/data/missions/
+/extensions/argos_25/data/push/
+/extensions/argos_25/evidence/
+/extensions/argos_25/literature/raw/
+/extensions/argos_25/health/runs/
+/extensions/argos_25/tail/runs/
+/extensions/argos_25/**/*.npz
+!/extensions/argos_25/data/extra/seek79.npz
+!/extensions/argos_25/audit/witness_mechanics.npz
+*.pt
+*.blend*
+*.zip
